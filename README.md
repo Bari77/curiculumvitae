@@ -2,6 +2,8 @@
 
 CV en ligne et vitrine de projets, en Angular 21 (standalone, zoneless, signals). Bilingue FR / EN, avec un CV PDF généré à la volée depuis les mêmes données.
 
+**CV en ligne : https://bari77.github.io/curiculumvitae/**
+
 ## Modifier le contenu
 
 Tout le contenu est dans **`public/data/cv.json`** : profil, parcours, compétences, projets, langues, technos (libellé, icône, couleur). Les textes ont une version `fr` et `en`. Le site et le PDF lisent ce même fichier, rien à maintenir en double.
