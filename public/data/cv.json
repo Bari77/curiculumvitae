@@ -294,7 +294,10 @@
       "id": "bac",
       "kind": "education",
       "start": "2016-07",
-      "org": { "fr": "Baccalauréat", "en": "High school" },
+      "org": {
+        "fr": "Baccalauréat",
+        "en": "High school"
+      },
       "title": {
         "fr": "Bac STI2D option SIN",
         "en": "Technical baccalaureate (STI2D, digital systems)"
@@ -757,20 +760,24 @@
         "en": "Pet management app, built with my mother and sold commercially."
       },
       "description": {
-        "fr": "Application mobile et web pour suivre ses animaux, plus un back-office utilisé par des élevages canins pour la facturation et leurs processus internes. Des formulaires en ligne remplissent automatiquement les documents Word des élevages.",
-        "en": "Mobile and web app to keep track of your pets, plus a back office used by dog breeders for invoicing and internal processes. Online forms fill in the breeders' Word documents automatically."
+        "fr": "Application mobile et web pour suivre ses animaux, plus un back-office utilisé par des élevages canins pour la facturation et leurs processus internes. Le back-office génère des PDF à partir de modèles .docx à variables : factures, récapitulatifs de questionnaire, etc.",
+        "en": "Mobile and web app to keep track of your pets, plus a back office used by dog breeders for invoicing and internal processes. The back office generates PDFs from .docx templates with variables: invoices, questionnaire summaries and more."
       },
       "highlights": {
         "fr": [
           "Plus de 1 000 utilisateurs et 600 animaux suivis",
           "Back-office de facturation pour élevages",
-          "Génération automatique de .docx depuis un formulaire en ligne, une app pour plusieurs élevages",
+          "Génération de PDF depuis des modèles .docx à variables (factures, récapitulatifs de questionnaire)",
+          "Formulaires en ligne : une seule app pour plusieurs élevages",
+          "Git structuré en monorepo : une branche par module (front, back, back-office, formulaires), conventions de branches strictes, changelog semver tenu à jour",
           "Chiffrement des données sensibles, plus de 1 600 commits depuis 2019"
         ],
         "en": [
           "More than 1,000 users and 600 pets tracked",
           "Invoicing back office for breeders",
-          "Automatic .docx generation from an online form, one app serving several breeders",
+          "PDF generation from .docx templates with variables (invoices, questionnaire summaries)",
+          "Online forms: one app serving several breeders",
+          "Structured monorepo Git flow: one branch per module (front, back, back office, forms), strict branch conventions, semver changelog kept up to date",
           "Sensitive data encryption, more than 1,600 commits since 2019"
         ]
       },
