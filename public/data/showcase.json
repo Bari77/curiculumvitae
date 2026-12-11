@@ -588,16 +588,16 @@
       "id": "rdvoptimiser",
       "intro": {
         "basic": {
-          "fr": "Pour ceux qui font des tournées : l'outil propose un meilleur ordre de rendez-vous pour passer moins de temps sur la route.",
-          "en": "For people doing rounds: the tool suggests a better order of appointments to spend less time on the road."
+          "fr": "Pour ceux qui font des tournées : l'outil propose un meilleur ordre de rendez-vous pour passer moins de temps sur la route, et montre le tout sur une carte.",
+          "en": "For people doing rounds: the tool suggests a better order of appointments to spend less time on the road, and shows it all on a map."
         },
         "medium": {
-          "fr": "On saisit les adresses et les créneaux qu'on peut déplacer, l'outil calcule les temps de trajet et réorganise la journée.",
-          "en": "Enter the addresses and the slots that can move; the tool computes travel times and reorganises the day."
+          "fr": "On saisit les adresses, la durée de chaque rendez-vous et ses horaires imposés ou flexibles. L'outil calcule la tournée, la compare à l'ordre initial, puis peut exporter le résultat vers votre agenda.",
+          "en": "Enter the addresses, each appointment's duration and whether its time is fixed or flexible. The tool plans the round, compares it with your original order, then can export the result to your calendar."
         },
         "tech": {
-          "fr": "Application web statique publiée sur GitHub Pages : calcul des trajets et réorganisation des créneaux.",
-          "en": "Static web app published on GitHub Pages: travel-time computation and slot reordering."
+          "fr": "Application web en TypeScript avec carte Leaflet sur OpenStreetMap, optimisation d'itinéraire sous contraintes horaires (créneaux imposés, attentes), export iCalendar et ouverture dans Google Maps.",
+          "en": "TypeScript web app with a Leaflet map on OpenStreetMap, route optimisation under time constraints (fixed slots, waiting time), iCalendar export and Google Maps links."
         }
       },
       "features": []

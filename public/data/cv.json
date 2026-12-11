@@ -1010,15 +1010,17 @@
       "featured": false,
       "year": "",
       "tagline": {
-        "fr": "Réorganise une tournée de rendez-vous pour réduire les trajets.",
-        "en": "Reorders a round of appointments to cut travel time."
+        "fr": "Réorganise une tournée de rendez-vous pour réduire les trajets, sans rien oublier.",
+        "en": "Reorders a round of appointments to cut travel time, without forgetting anything."
       },
       "description": {
-        "fr": "Pour ceux qui enchaînent des rendez-vous et peuvent les déplacer : l'outil optimise le temps de trajet et propose un nouvel ordre.",
-        "en": "For anyone doing rounds of movable appointments: it optimises travel time and suggests a new order."
+        "fr": "Pour ceux qui enchaînent des rendez-vous à Paris ou ailleurs : on saisit les adresses, la durée de chaque rendez-vous et ses horaires imposés ou flexibles. L'outil calcule la tournée sur une carte, et propose un nouvel ordre qui réduit le temps de trajet et les temps d'attente, avec la comparaison avec l'ordre initial.",
+        "en": "For anyone chaining appointments in Paris or elsewhere: enter the addresses, each appointment's duration, and whether its time is fixed or flexible. The tool plans the round on a map and suggests a new order that cuts travel and waiting time, with a comparison against your original order."
       },
       "tech": [
-        "typescript"
+        "typescript",
+        "html5",
+        "css3"
       ],
       "links": [
         {
@@ -1030,7 +1032,23 @@
           "url": "https://github.com/Bari77/RdvOptimiser"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/rdvoptimiser/1.jpg"
+      ],
+      "highlights": {
+        "fr": [
+          "Carte interactive Leaflet et OpenStreetMap, avec l'itinéraire tracé",
+          "Heures imposées ou flexibles, durée propre à chaque rendez-vous",
+          "Comparaison avec l'ordre saisi : trajet, distance et attente gagnés",
+          "Export de la tournée en .ics pour l'agenda, ouverture dans Google Maps"
+        ],
+        "en": [
+          "Interactive Leaflet and OpenStreetMap map, with the route drawn",
+          "Fixed or flexible times, a duration for each appointment",
+          "Comparison with your original order: travel, distance and waiting saved",
+          "Export the round as .ics for your calendar, open it in Google Maps"
+        ]
+      }
     },
     {
       "id": "tabula",
