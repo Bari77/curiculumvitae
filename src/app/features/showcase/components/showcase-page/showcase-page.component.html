@@ -30,6 +30,9 @@
         <div class="grid">
             @for (sp of store.smallProjects(); track sp.project.id) {
                 <article class="card" [id]="'p-' + sp.project.id">
+                    @if (sp.project.screenshots.length) {
+                        <img class="thumb" [src]="sp.project.screenshots[0]" [alt]="sp.project.name" loading="lazy" />
+                    }
                     <h3>{{ sp.project.name }}</h3>
                     <p>{{ locale.t(sp.entry.intro[view.level()]) }}</p>
                     @for (link of sp.project.links; track link.url) {

@@ -93,6 +93,15 @@
         scroll-margin-top: 140px;
     }
 
+    .thumb {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: contain;
+        background: var(--surface-2);
+        border-radius: 10px;
+        border: 1px solid var(--line);
+    }
+
     p {
         color: #c9cfda;
         font-size: 15.5px;

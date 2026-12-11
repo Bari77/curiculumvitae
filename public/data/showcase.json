@@ -429,10 +429,12 @@
       ],
       "impressive": {
         "fr": [
-          "Outil interne devenu brique de mes autres produits, intégré dans leurs scripts de build"
+          "Outil interne devenu brique de mes autres produits : 7 projets suivis, dont Kert'App Front à 15 360 libellés traduits en 12 langues",
+          "Intégré dans les scripts de build de mes applications"
         ],
         "en": [
-          "An internal tool that became a building block of my other products, wired into their build scripts"
+          "An internal tool that became a building block of my other products: 7 projects tracked, including Kert'App Front with 15,360 strings translated into 12 languages",
+          "Wired into my applications' build scripts"
         ]
       }
     },
@@ -568,12 +570,12 @@
       "id": "kansoboard",
       "intro": {
         "basic": {
-          "fr": "Un tableau pour organiser ses tâches en colonnes, comme des post-its qu'on déplace.",
+          "fr": "Un tableau pour organiser les tâches en colonnes, comme des post-its qu'on déplace.",
           "en": "A board to organise tasks in columns, like sticky notes you move around."
         },
         "medium": {
-          "fr": "Projets, tableaux et cartes qui avancent d'étape en étape : une version légère et auto-hébergée des boards Azure DevOps.",
-          "en": "Projects, boards and cards moving from step to step: a light, self-hosted take on Azure DevOps boards."
+          "fr": "Projets, tableaux et cartes numérotées qui avancent d'étape en étape, de « New » jusqu'à « Testing ». C'est mon outil de suivi quotidien pour Kert'App.",
+          "en": "Projects, boards and numbered cards moving from step to step, from « New » to « Testing ». It is my daily tracking tool for Kert'App."
         },
         "tech": {
           "fr": "Application web auto-hébergée sur mon infrastructure, code source public sur GitHub.",
@@ -608,12 +610,12 @@
           "en": "A tool to dig into raw data by asking simple questions."
         },
         "medium": {
-          "fr": "On colle un fichier JSON et on l'interroge en SQL, le langage des bases de données.",
-          "en": "Paste a JSON file and query it in SQL, the language of databases."
+          "fr": "On colle un fichier JSON, son schéma apparaît tout seul, et on l'interroge en SQL, le langage des bases de données.",
+          "en": "Paste a JSON file, its schema appears on its own, and query it in SQL, the language of databases."
         },
         "tech": {
-          "fr": "Moteur de requêtes SQL sur JSON côté navigateur, publié sur GitHub Pages.",
-          "en": "In-browser SQL query engine over JSON, published on GitHub Pages."
+          "fr": "Moteur de requêtes SQL sur JSON côté navigateur, détection du schéma, publié sur GitHub Pages.",
+          "en": "In-browser SQL query engine over JSON, schema detection, published on GitHub Pages."
         }
       },
       "features": []
@@ -626,12 +628,12 @@
           "en": "Software that automatically backs up a PC's important folders to a remote server."
         },
         "medium": {
-          "fr": "On choisit les dossiers, on suit les sauvegardes depuis une page web et on restaure en cas de besoin, via SFTP.",
-          "en": "Pick folders, track backups from a web page and restore when needed, over SFTP."
+          "fr": "On choisit les dossiers, une tâche s'exécute toute seule (par exemple toutes les 6 h), on suit le statut dans une page web et on restaure en cas de besoin depuis le serveur FTP.",
+          "en": "Pick folders, a job runs by itself (for example every 6 hours), follow its status in a web page and restore from the FTP server when needed."
         },
         "tech": {
-          "fr": "Outil Windows avec interface web d'administration et transfert SFTP.",
-          "en": "Windows tool with a web admin interface and SFTP transfer."
+          "fr": "Outil Windows avec interface web d'administration, tâches planifiées, journaux et transfert FTP.",
+          "en": "Windows tool with a web admin interface, scheduled jobs, logs and FTP transfer."
         }
       },
       "features": []
@@ -644,12 +646,12 @@
           "en": "A small program that shows what takes up space on your hard drive."
         },
         "medium": {
-          "fr": "Il affiche l'arborescence des dossiers avec la taille de chacun, pour savoir quoi nettoyer.",
-          "en": "It shows the folder tree with each folder's size, so you know what to clean up."
+          "fr": "Il analyse un lecteur et affiche l'arborescence avec la taille de chaque dossier et une barre de proportion, pour savoir quoi nettoyer.",
+          "en": "It scans a drive and shows the folder tree with each folder's size and a proportion bar, so you know what to clean up."
         },
         "tech": {
-          "fr": "Outil de bureau Windows, parcours récursif de l'arborescence avec agrégation des tailles.",
-          "en": "Windows desktop tool, recursive tree walk with size aggregation."
+          "fr": "Application de bureau Windows (v2.0), parcours récursif de l'arborescence avec agrégation des tailles.",
+          "en": "Windows desktop app (v2.0), recursive tree walk with size aggregation."
         }
       },
       "features": []

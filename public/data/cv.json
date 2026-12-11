@@ -818,13 +818,13 @@
       },
       "highlights": {
         "fr": [
-          "Mise à l'échelle automatique selon la charge",
+          "Ouverture ou retrait automatique selon la charge (seuils à 80 % et 40 %)",
           "Bot d'alerte en cas de pic soudain",
           "Gestion des incidents et des anomalies",
           "Bannissement automatique des sondes"
         ],
         "en": [
-          "Automatic scaling based on load",
+          "Automatic scale-out and scale-in based on load (80% and 40% thresholds)",
           "Alert bot on sudden spikes",
           "Incident and anomaly tracking",
           "Automatic banning of probing bots"
@@ -845,7 +845,9 @@
           "url": "https://vectordock.bariserv.net/"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/vectordock/1.jpg"
+      ]
     },
     {
       "id": "babelary",
@@ -863,11 +865,13 @@
       "highlights": {
         "fr": [
           "CLI babelary push / pull",
-          "Utilisé par Kert'App et GamersCommunity"
+          "Kert'App Front : 15 360 libellés traduits en 12 langues, à 100 %",
+          "7 projets suivis, dont Kert'App et GamersCommunity"
         ],
         "en": [
           "babelary push / pull CLI",
-          "Used by Kert'App and GamersCommunity"
+          "Kert'App Front: 15,360 strings translated into 12 languages, 100%",
+          "7 projects tracked, including Kert'App and GamersCommunity"
         ]
       },
       "tech": [
@@ -884,7 +888,9 @@
           "url": "https://babelary.bariserv.net/"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/babelary/1.jpg"
+      ]
     },
     {
       "id": "pensionflow",
@@ -936,8 +942,8 @@
         "en": "Decision support for insurance claim experts."
       },
       "description": {
-        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…) et produit des textes prêts à coller dans le dossier. Les contrats des compagnies sont alimentés par ma compagne, experte du domaine.",
-        "en": "A question tree finds which indemnity agreement applies (IRSI, CIDECOP…) and produces ready-to-paste text for the claim file. Insurers' contracts are maintained by my partner, a domain expert."
+        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…), puis un formulaire d'expertise calcule capitaux et frais selon le contrat, et produit des textes prêts à coller dans le dossier. Les contrats des compagnies sont alimentés par ma compagne, experte du domaine.",
+        "en": "A question tree finds which indemnity agreement applies (IRSI, CIDECOP…), then an expertise form computes capital and costs from the contract and produces ready-to-paste texts for the claim file. Insurers' contracts are maintained by my partner, a domain expert."
       },
       "highlights": {
         "fr": [
@@ -963,7 +969,9 @@
           "url": "https://adh.bariserv.net/expertise.html"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/adh/1.jpg"
+      ]
     },
     {
       "id": "kansoboard",
@@ -971,12 +979,12 @@
       "featured": false,
       "year": "",
       "tagline": {
-        "fr": "Une version légère et auto-hébergée des boards Azure DevOps.",
-        "en": "A light, self-hosted take on Azure DevOps boards."
+        "fr": "Un tableau Kanban auto-hébergé pour suivre les tâches de mes projets.",
+        "en": "A self-hosted Kanban board to track the tasks of my projects."
       },
       "description": {
-        "fr": "Projets, boards par projet, cartes et tâches qui avancent de colonne en colonne.",
-        "en": "Projects, boards per project, cards and tasks moving from column to column."
+        "fr": "Projets, tableaux par projet, cartes numérotées qui avancent de colonne en colonne (New, Ready to dev, In progress, Dev Done, Testing). Je m'en sers pour suivre le développement de Kert'App.",
+        "en": "Projects, a board per project, numbered cards moving across columns (New, Ready to dev, In progress, Dev Done, Testing). I use it to track Kert'App's development."
       },
       "tech": [
         "angular",
@@ -992,7 +1000,9 @@
           "url": "https://github.com/Bari77/KansoBoard"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/kansoboard/1.jpg"
+      ]
     },
     {
       "id": "rdvoptimiser",
@@ -1049,7 +1059,21 @@
           "url": "https://github.com/Bari77/json-sql"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/tabula/1.jpg"
+      ],
+      "highlights": {
+        "fr": [
+          "Schéma détecté automatiquement, requêtes sauvegardées",
+          "Résultats copiables en texte, Markdown ou TSV",
+          "Interface en français et en anglais"
+        ],
+        "en": [
+          "Schema detected automatically, saved queries",
+          "Results copyable as text, Markdown or TSV",
+          "Interface in French and English"
+        ]
+      }
     },
     {
       "id": "restorehub",
@@ -1057,12 +1081,12 @@
       "featured": false,
       "year": "",
       "tagline": {
-        "fr": "Sauvegardes de dossiers Windows vers un SFTP, avec interface web.",
-        "en": "Windows folder backups to SFTP, with a web interface."
+        "fr": "Sauvegardes FTP planifiées de mes dossiers Windows, avec interface web.",
+        "en": "Scheduled FTP backups of my Windows folders, with a web interface."
       },
       "description": {
-        "fr": "Choisir les dossiers à sauvegarder, suivre les sauvegardes et les restaurer depuis un serveur SFTP.",
-        "en": "Pick folders to back up, track backups and restore them from an SFTP server."
+        "fr": "Des tâches de sauvegarde automatiques (par exemple toutes les 6 h) sur plusieurs dossiers, avec le statut de la dernière exécution, les journaux et la restauration en un clic.",
+        "en": "Automatic backup jobs (for example every 6 hours) across several folders, with the status of the last run, logs and one-click restore."
       },
       "tech": [
         "dotnet",
@@ -1074,7 +1098,21 @@
           "url": "https://github.com/Bari77/RestoreHub"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/restorehub/1.jpg"
+      ],
+      "highlights": {
+        "fr": [
+          "Tâches planifiées avec statut et journaux",
+          "Restauration depuis le serveur FTP",
+          "Interface web d'administration"
+        ],
+        "en": [
+          "Scheduled jobs with status and logs",
+          "Restore from the FTP server",
+          "Web admin interface"
+        ]
+      }
     },
     {
       "id": "spacemanager",
@@ -1086,8 +1124,8 @@
         "en": "See what fills your hard drive, folder by folder."
       },
       "description": {
-        "fr": "Petit outil Windows qui affiche l'arborescence des dossiers et sous-dossiers avec leur taille.",
-        "en": "Small Windows tool showing the folder tree with the size of each folder."
+        "fr": "Application de bureau Windows : elle analyse un lecteur et affiche l'arborescence avec la taille de chaque dossier et une barre de proportion, pour repérer en un coup d'œil ce qui prend la place.",
+        "en": "Windows desktop app: it scans a drive and shows the folder tree with each folder's size and a proportion bar, so you can spot what takes up space at a glance."
       },
       "tech": [
         "csharp",
@@ -1099,7 +1137,9 @@
           "url": "https://github.com/Bari77/SpaceManager"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/spacemanager/1.jpg"
+      ]
     }
   ],
   "languages": [
