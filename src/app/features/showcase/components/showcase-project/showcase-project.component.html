@@ -17,9 +17,15 @@
                 </div>
             }
         </div>
-        <div class="shot" [class.phone]="p.screenshotFormat === 'phone'">
+        <div class="shot">
             @if (p.screenshots.length) {
-                <img [src]="p.screenshots[0]" [alt]="p.name" loading="lazy" />
+                <app-shot
+                    [src]="p.screenshots[0]"
+                    [alt]="p.name"
+                    [format]="p.screenshotFormat === 'phone' ? 'phone' : 'window'"
+                    [focus]="p.shotFocus ?? '50% 50%'"
+                    [zoom]="p.shotZoom ?? 1"
+                />
             } @else {
                 <div class="placeholder">
                     <span>{{ p.name }}</span>

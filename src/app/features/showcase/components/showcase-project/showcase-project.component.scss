@@ -250,3 +250,16 @@ h2 {
         margin-inline: auto;
     }
 }
+
+.shot,
+.shot.phone {
+    border: 0;
+    border-radius: 0;
+    background: none;
+    padding: 0;
+    overflow: visible;
+    display: block;
+}
+.shot.phone {
+    padding: 14px 0;
+}

@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, ElementRef, inject, input
 import { LocaleStore } from "@core/i18n/locale.store";
 import { ViewStore } from "@core/navigation/view.store";
 import { UiLabelKey } from "@core/i18n/ui-labels";
+import { AppShotComponent } from "@shared/components/app-shot/app-shot.component";
 import { IconComponent } from "@shared/components/icon/icon.component";
 import { TechBadgeComponent } from "@shared/components/tech-badge/tech-badge.component";
 import { LinkKind, Project, ProjectLink } from "../../models/cv.model";
@@ -17,7 +18,7 @@ const LINK_META: Record<LinkKind, { icon: string; label: UiLabelKey }> = {
 @Component({
     selector: "app-project-card",
     changeDetection: ChangeDetectionStrategy.OnPush,
-    imports: [TechBadgeComponent, IconComponent],
+    imports: [TechBadgeComponent, IconComponent, AppShotComponent],
     templateUrl: "./project-card.component.html",
     styleUrl: "./project-card.component.scss",
     host: { "[class.featured]": "project().featured", class: "card" },
@@ -26,6 +27,9 @@ export class ProjectCardComponent {
     public readonly project = input.required<Project>();
 
     protected readonly locale = inject(LocaleStore);
+    protected readonly isPhone = computed(() => this.project().screenshotFormat === "phone");
+    protected readonly focus = computed(() => this.project().shotFocus ?? "50% 50%");
+    protected readonly zoom = computed(() => this.project().shotZoom ?? 1);
     protected readonly filter = inject(ProjectsFilterStore);
     protected readonly view = inject(ViewStore);
     protected readonly showcaseHref = ViewStore.showcaseHash("tech");

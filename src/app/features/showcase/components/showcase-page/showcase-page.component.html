@@ -31,7 +31,9 @@
             @for (sp of store.smallProjects(); track sp.project.id) {
                 <article class="card" [id]="'p-' + sp.project.id">
                     @if (sp.project.screenshots.length) {
-                        <img class="thumb" [src]="sp.project.screenshots[0]" [alt]="sp.project.name" loading="lazy" />
+                        <div class="thumb">
+                            <app-shot [src]="sp.project.screenshots[0]" [alt]="sp.project.name" [focus]="sp.project.shotFocus ?? '50% 50%'" [zoom]="sp.project.shotZoom ?? 1" />
+                        </div>
                     }
                     <h3>{{ sp.project.name }}</h3>
                     <p>{{ locale.t(sp.entry.intro[view.level()]) }}</p>

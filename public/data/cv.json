@@ -847,7 +847,9 @@
       ],
       "screenshots": [
         "projects/vectordock/1.jpg"
-      ]
+      ],
+      "shotFocus": "50% 20%",
+      "shotZoom": 1.1
     },
     {
       "id": "babelary",
@@ -890,7 +892,9 @@
       ],
       "screenshots": [
         "projects/babelary/1.jpg"
-      ]
+      ],
+      "shotFocus": "45% 30%",
+      "shotZoom": 1.1
     },
     {
       "id": "pensionflow",
@@ -971,7 +975,9 @@
       ],
       "screenshots": [
         "projects/adh/1.jpg"
-      ]
+      ],
+      "shotFocus": "50% 20%",
+      "shotZoom": 1.05
     },
     {
       "id": "kansoboard",
@@ -1002,7 +1008,9 @@
       ],
       "screenshots": [
         "projects/kansoboard/1.jpg"
-      ]
+      ],
+      "shotFocus": "35% 30%",
+      "shotZoom": 1.05
     },
     {
       "id": "rdvoptimiser",
@@ -1048,7 +1056,9 @@
           "Comparison with your original order: travel, distance and waiting saved",
           "Export the round as .ics for your calendar, open it in Google Maps"
         ]
-      }
+      },
+      "shotFocus": "50% 40%",
+      "shotZoom": 1.12
     },
     {
       "id": "tabula",
@@ -1091,7 +1101,9 @@
           "Results copyable as text, Markdown or TSV",
           "Interface in French and English"
         ]
-      }
+      },
+      "shotFocus": "62% 18%",
+      "shotZoom": 1.12
     },
     {
       "id": "restorehub",
@@ -1130,7 +1142,9 @@
           "Restore from the FTP server",
           "Web admin interface"
         ]
-      }
+      },
+      "shotFocus": "30% 12%",
+      "shotZoom": 1.15
     },
     {
       "id": "spacemanager",
@@ -1157,7 +1171,9 @@
       ],
       "screenshots": [
         "projects/spacemanager/1.jpg"
-      ]
+      ],
+      "shotFocus": "30% 15%",
+      "shotZoom": 1.1
     }
   ],
   "languages": [

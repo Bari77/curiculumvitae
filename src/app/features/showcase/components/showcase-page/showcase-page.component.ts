@@ -1,6 +1,7 @@
 import { afterRenderEffect, ChangeDetectionStrategy, Component, inject, signal } from "@angular/core";
 import { LocaleStore } from "@core/i18n/locale.store";
 import { ViewStore } from "@core/navigation/view.store";
+import { AppShotComponent } from "@shared/components/app-shot/app-shot.component";
 import { IconComponent } from "@shared/components/icon/icon.component";
 import { ShowcaseStore } from "../../stores/showcase.store";
 import { LevelSwitchComponent } from "../level-switch/level-switch.component";
@@ -9,7 +10,7 @@ import { ShowcaseProjectComponent } from "../showcase-project/showcase-project.c
 @Component({
     selector: "app-showcase-page",
     changeDetection: ChangeDetectionStrategy.OnPush,
-    imports: [LevelSwitchComponent, ShowcaseProjectComponent, IconComponent],
+    imports: [LevelSwitchComponent, ShowcaseProjectComponent, IconComponent, AppShotComponent],
     templateUrl: "./showcase-page.component.html",
     styleUrl: "./showcase-page.component.scss",
 })

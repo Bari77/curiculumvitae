@@ -1,9 +1,15 @@
 @let p = project();
-<div class="media" [class.phone]="p.screenshotFormat === 'phone'">
+<div class="media" [class.phone]="isPhone()">
     @if (p.screenshots.length) {
         <div class="gallery" #gallery tabindex="0" (keydown)="onKey($event)" [attr.aria-label]="p.name">
-            @for (shot of p.screenshots; track shot) {
-                <img [src]="shot" [alt]="p.name + ' ' + ($index + 1)" loading="lazy" />
+            @for (shot of p.screenshots; track shot; let i = $index) {
+                <app-shot
+                    [src]="shot"
+                    [alt]="p.name + ' ' + (i + 1)"
+                    [format]="isPhone() ? 'phone' : 'window'"
+                    [focus]="i === 0 ? focus() : '50% 50%'"
+                    [zoom]="i === 0 ? zoom() : 1"
+                />
             }
         </div>
         @if (p.screenshots.length > 1) {

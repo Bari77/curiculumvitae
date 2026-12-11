@@ -79,6 +79,9 @@ export interface Project {
     screenshots: string[];
     /** "phone": portrait mobile captures, shown at their natural ratio. Default: landscape 16:10. */
     screenshotFormat?: "landscape" | "phone";
+    /** Zoom centre on the first capture, e.g. "62% 18%", and zoom factor. */
+    shotFocus?: string;
+    shotZoom?: number;
     architecture?: ArchitectureLayer[];
 }
 
