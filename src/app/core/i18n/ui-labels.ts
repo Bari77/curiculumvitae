@@ -6,7 +6,7 @@ export const UI_LABELS = {
     navSkills: { fr: "Compétences", en: "Skills" },
     navProjects: { fr: "Projets", en: "Projects" },
     navContact: { fr: "Contact", en: "Contact" },
-    downloadCv: { fr: "CV en PDF", en: "PDF résumé" },
+    downloadCv: { fr: "CV en PDF", en: "Download CV" },
     generating: { fr: "Génération…", en: "Generating…" },
     seeProjects: { fr: "Voir mes projets", en: "See my projects" },
     yearsCoding: { fr: "ans de code, depuis mes 12 ans", en: "years of coding, since age 12" },
@@ -68,7 +68,7 @@ export const UI_LABELS = {
     },
     footer: {
         fr: "Site construit en Angular, données et CV PDF générés depuis le même fichier.",
-        en: "Built with Angular; the site and the PDF résumé come from the same data file.",
+        en: "Built with Angular; the site and the PDF CV come from the same data file.",
     },
     pdfProfile: { fr: "Profil", en: "Profile" },
     pdfExperience: { fr: "Expérience", en: "Experience" },

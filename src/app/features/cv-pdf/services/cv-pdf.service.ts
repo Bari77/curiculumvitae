@@ -16,7 +16,7 @@ interface PdfMakeStatic {
     createPdf(doc: TDocumentDefinitions): { download(name: string): void; getBlob(cb: (b: Blob) => void): void };
 }
 
-/** Builds the PDF résumé from the same data as the website. */
+/** Builds the PDF CV from the same data as the website. */
 @Injectable({ providedIn: "root" })
 export class CvPdfService {
     public async download(cv: Cv, lang: Lang, photo: string | null): Promise<void> {
