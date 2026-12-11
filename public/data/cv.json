@@ -798,7 +798,10 @@
           "url": "https://kertapp.bariserv.net/tabs/pets"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        "projects/kertapp/1.jpg"
+      ],
+      "screenshotFormat": "phone"
     },
     {
       "id": "vectordock",
@@ -918,7 +921,10 @@
         "docker"
       ],
       "links": [],
-      "screenshots": []
+      "screenshots": [
+        "projects/pensionflow/1.jpg"
+      ],
+      "screenshotFormat": "phone"
     },
     {
       "id": "adh",

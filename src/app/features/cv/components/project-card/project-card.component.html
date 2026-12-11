@@ -1,5 +1,5 @@
 @let p = project();
-<div class="media">
+<div class="media" [class.phone]="p.screenshotFormat === 'phone'">
     @if (p.screenshots.length) {
         <div class="gallery" #gallery tabindex="0" (keydown)="onKey($event)" [attr.aria-label]="p.name">
             @for (shot of p.screenshots; track shot) {

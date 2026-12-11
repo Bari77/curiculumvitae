@@ -77,6 +77,8 @@ export interface Project {
     tech: string[];
     links: ProjectLink[];
     screenshots: string[];
+    /** "phone": portrait mobile captures, shown at their natural ratio. Default: landscape 16:10. */
+    screenshotFormat?: "landscape" | "phone";
     architecture?: ArchitectureLayer[];
 }
 

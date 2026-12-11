@@ -17,7 +17,7 @@
                 </div>
             }
         </div>
-        <div class="shot">
+        <div class="shot" [class.phone]="p.screenshotFormat === 'phone'">
             @if (p.screenshots.length) {
                 <img [src]="p.screenshots[0]" [alt]="p.name" loading="lazy" />
             } @else {
