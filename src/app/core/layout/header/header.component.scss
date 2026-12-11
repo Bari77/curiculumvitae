@@ -56,6 +56,11 @@
     }
 }
 
+.levels {
+    margin-inline: auto;
+    width: min(100%, 420px);
+}
+
 .actions {
     display: flex;
     align-items: center;
@@ -99,16 +104,30 @@
     }
 }
 
+@media (max-width: 760px) {
+    .bar:has(.levels) {
+        flex-wrap: wrap;
+        padding-block: 8px;
+    }
+
+    .levels {
+        order: 3;
+        width: 100%;
+    }
+}
+
 @media (max-width: 560px) {
     .name {
         display: none;
     }
 
-    .pdf span {
+    .pdf span,
+    .back span {
         display: none;
     }
 
-    .pdf {
+    .pdf,
+    .back {
         padding: 0 12px;
     }
 }

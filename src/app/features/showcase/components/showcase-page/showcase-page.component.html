@@ -1,0 +1,44 @@
+<header class="hero">
+    <div class="wrap">
+        <h1>{{ locale.label("showcaseTitle") }}</h1>
+        @if (store.intro(); as intro) {
+            <p class="lead">{{ locale.t(intro[view.level()]) }}</p>
+        }
+        <div class="controls">
+            <app-level-switch [withHints]="true" />
+            <button type="button" class="btn" (click)="copyLink()">
+                <app-icon name="copy" [size]="16" />
+                {{ copied() ? locale.label("linkCopied") : locale.label("copyLink") }}
+            </button>
+        </div>
+    </div>
+</header>
+
+@if (store.projects().length) {
+    <nav class="wrap jump" aria-label="Projets">
+        @for (sp of store.mainProjects(); track sp.project.id) {
+            <button type="button" (click)="scrollTo(sp.project.id)">{{ sp.project.name }}</button>
+        }
+    </nav>
+    <div class="wrap list">
+        @for (sp of store.mainProjects(); track sp.project.id) {
+            <app-showcase-project [item]="sp" />
+        }
+    </div>
+    <section class="wrap small">
+        <h2>{{ locale.label("smallToolsTitle") }}</h2>
+        <div class="grid">
+            @for (sp of store.smallProjects(); track sp.project.id) {
+                <article class="card" [id]="'p-' + sp.project.id">
+                    <h3>{{ sp.project.name }}</h3>
+                    <p>{{ locale.t(sp.entry.intro[view.level()]) }}</p>
+                    @for (link of sp.project.links; track link.url) {
+                        <a [href]="link.url" target="_blank" rel="noopener">{{ link.url.replace("https://", "").replace("http://", "") }}</a>
+                    }
+                </article>
+            }
+        </div>
+    </section>
+} @else if (store.loading()) {
+    <p class="wrap state">{{ locale.label("generating") }}</p>
+}

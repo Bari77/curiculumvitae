@@ -34,3 +34,13 @@
 .empty {
     color: var(--muted);
 }
+
+.showcase-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    justify-self: start;
+    min-height: 44px;
+    font-weight: 600;
+    text-decoration: none;
+}

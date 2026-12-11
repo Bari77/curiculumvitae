@@ -1,0 +1,94 @@
+@let p = item().project;
+@let e = item().entry;
+@let level = view.level();
+<article class="card" [id]="'p-' + p.id" [style.--c]="color()">
+    <div class="top">
+        <div class="head">
+            <h2>{{ p.name }}</h2>
+            <p class="tagline">{{ locale.t(p.tagline) }}</p>
+            @if (p.links.length) {
+                <div class="links">
+                    @for (link of p.links; track link.url) {
+                        <a class="btn" [href]="link.url" target="_blank" rel="noopener">
+                            <app-icon [name]="link.kind === 'repo' ? 'github' : link.kind === 'docs' ? 'book' : 'external'" />
+                            {{ link.label ? locale.t(link.label) : linkLabel(link.kind) }}
+                        </a>
+                    }
+                </div>
+            }
+        </div>
+        <div class="shot">
+            @if (p.screenshots.length) {
+                <img [src]="p.screenshots[0]" [alt]="p.name" loading="lazy" />
+            } @else {
+                <div class="placeholder">
+                    <span>{{ p.name }}</span>
+                    <small>{{ locale.label("screenshotSoon") }}</small>
+                </div>
+            }
+        </div>
+    </div>
+
+    @if (e.facts) {
+        <ul class="facts">
+            @for (f of e.facts; track f.value) {
+                <li>
+                    <strong>{{ f.value }}</strong>
+                    <span>{{ locale.t(f.label) }}</span>
+                </li>
+            }
+        </ul>
+    }
+
+    <p class="intro">{{ locale.t(e.intro[level]) }}</p>
+
+    @if (e.features.length) {
+        <h3 class="sub">{{ locale.label("featuresTitle") }}</h3>
+        <div class="features">
+            @for (f of e.features; track $index) {
+                <section>
+                    <h4>{{ locale.t(f.title) }}</h4>
+                    <p>{{ locale.t(f[level]) }}</p>
+                </section>
+            }
+        </div>
+    }
+
+    @if (isTech()) {
+        <div class="tech">
+            @if (p.architecture) {
+                <div class="arch">
+                    <h3 class="sub">{{ locale.label("archTitle") }}</h3>
+                    @for (layer of p.architecture; track $index) {
+                        <div class="layer">
+                            <span class="layer-name">{{ locale.t(layer.layer) }}</span>
+                            <div class="boxes">
+                                @for (it of layer.items; track $index) {
+                                    <span class="box">{{ locale.t(it) }}</span>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            @if (e.impressive) {
+                <div>
+                    <h3 class="sub">{{ locale.label("impressiveTitle") }}</h3>
+                    <ul class="impressive">
+                        @for (i of locale.t(e.impressive); track $index) {
+                            <li>{{ i }}</li>
+                        }
+                    </ul>
+                </div>
+            }
+            <div class="stack">
+                <h3 class="sub">{{ locale.label("stackTitle") }}</h3>
+                <div class="chips">
+                    @for (t of p.tech; track t) {
+                        <app-tech-badge [id]="t" />
+                    }
+                </div>
+            </div>
+        </div>
+    }
+</article>

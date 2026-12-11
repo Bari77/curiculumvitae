@@ -1,0 +1,658 @@
+{
+  "intro": {
+    "basic": {
+      "fr": "Voici les applications que j'ai imaginées, construites et que je fais tourner moi-même. Pour chacune : à quoi elle sert, pour qui, et ce qu'elle change au quotidien.",
+      "en": "These are the applications I imagined, built and run myself. For each one: what it does, who it is for, and what it changes day to day."
+    },
+    "medium": {
+      "fr": "Chaque projet est une application complète : une interface (site ou appli mobile), un serveur qui stocke les données, et une mise en ligne que je gère de bout en bout sur mon propre serveur.",
+      "en": "Each project is a complete application: an interface (website or mobile app), a server that stores the data, and hosting I manage end to end on my own server."
+    },
+    "tech": {
+      "fr": "Stacks, architecture et choix techniques. Tout est conçu, codé, conteneurisé, déployé et exploité par moi, majoritairement en .NET et Angular, sur ma propre infrastructure.",
+      "en": "Stacks, architecture and technical choices. Everything is designed, coded, containerised, deployed and operated by me, mostly in .NET and Angular, on my own infrastructure."
+    }
+  },
+  "projects": [
+    {
+      "id": "kertapp",
+      "facts": [
+        {
+          "value": "+1 000",
+          "label": {
+            "fr": "utilisateurs",
+            "en": "users"
+          }
+        },
+        {
+          "value": "600",
+          "label": {
+            "fr": "animaux suivis",
+            "en": "pets tracked"
+          }
+        },
+        {
+          "value": "13",
+          "label": {
+            "fr": "langues",
+            "en": "languages"
+          }
+        },
+        {
+          "value": "2019",
+          "label": {
+            "fr": "en ligne depuis",
+            "en": "live since"
+          }
+        }
+      ],
+      "intro": {
+        "basic": {
+          "fr": "Kert'App, c'est le carnet de santé de vos animaux, dans votre téléphone. On y retrouve tout au même endroit : vaccins, vermifuges, poids, traitements, contacts du vétérinaire. L'application prévient au bon moment, pour ne plus rien oublier. Née avec ma mère, éleveuse, elle est utilisée aujourd'hui par plus de 1 000 personnes, et des élevages l'utilisent aussi pour gérer leurs réservations et leurs factures.",
+          "en": "Kert'App is your pets' health record, on your phone. Everything sits in one place: vaccines, deworming, weight, treatments, the vet's contact details. The app reminds you at the right time, so nothing gets forgotten. Created with my mother, a dog breeder, it is now used by more than 1,000 people, and breeders also use it to manage bookings and invoices."
+        },
+        "medium": {
+          "fr": "Une application mobile (iOS et Android) et web, avec un modèle freemium : une formule gratuite et trois abonnements de 2,99 € à 8,99 € par mois, payables sur le web, Google Play ou l'App Store. Autour de l'application grand public, un back-office et des formulaires en ligne servent aux élevages professionnels. Le tout tourne sur mon serveur, en 13 langues, avec plus de 1 600 évolutions livrées depuis 2019.",
+          "en": "A mobile (iOS and Android) and web app with a freemium model: a free plan and three subscriptions from €2.99 to €8.99 a month, payable on the web, Google Play or the App Store. Around the consumer app, a back office and online forms serve professional breeders. It all runs on my server, in 13 languages, with more than 1,600 changes shipped since 2019."
+        },
+        "tech": {
+          "fr": "Monorepo de quatre modules : app Ionic/Capacitor en Angular 21, back-office Angular, formulaires Angular multi-tenant et API .NET en clean architecture (Api, Application, Core, Infrastructure, Encryption) sur SQL Server. Conteneurs Docker/Podman derrière nginx, environnements staging et prod, Git flow par module et changelog semver.",
+          "en": "Four-module monorepo: Ionic/Capacitor app in Angular 21, Angular back office, multi-tenant Angular forms and a .NET clean-architecture API (Api, Application, Core, Infrastructure, Encryption) on SQL Server. Docker/Podman containers behind nginx, staging and production environments, per-module Git flow and a semver changelog."
+        }
+      },
+      "features": [
+        {
+          "title": {
+            "fr": "La fiche de chaque animal",
+            "en": "A profile for every pet"
+          },
+          "basic": {
+            "fr": "Identité, photo, race, puce, parents : tout est rangé dans une fiche. On suit le poids et la taille sur une courbe, les activités et les traitements, et même les chaleurs et la mise bas pour les éleveurs.",
+            "en": "Identity, photo, breed, microchip, parents: it is all in one profile. Weight and height are tracked on a chart, along with activities, treatments, and even heat cycles and births for breeders."
+          },
+          "medium": {
+            "fr": "Huit modules par animal (fiche, note, traitements, rappels, reproduction, activités, taille, poids), débloqués selon la formule. La prévision de mise bas est calculée selon l'espèce, les statistiques de cycle aussi.",
+            "en": "Eight modules per pet (profile, notes, treatments, reminders, breeding, activities, height, weight), unlocked by plan. Expected birth dates and cycle statistics are computed per species."
+          },
+          "tech": {
+            "fr": "Front Angular 21 avec signals et resources, skeleton loading contextualisé, mode hors ligne sur cache, graphiques d'évolution. Le plan effectif est celui du propriétaire de l'animal, résolu côté API pour chaque fonctionnalité.",
+            "en": "Angular 21 front end with signals and resources, contextual skeleton loading, offline mode from cache, trend charts. The effective plan is the pet owner's, resolved by the API for every feature."
+          }
+        },
+        {
+          "title": {
+            "fr": "Des rappels qui arrivent au bon moment",
+            "en": "Reminders that arrive on time"
+          },
+          "basic": {
+            "fr": "Vaccin dans trois semaines, vermifuge à renouveler : le téléphone sonne le jour voulu. Un calendrier montre d'un coup d'œil tout ce qui arrive dans le mois.",
+            "en": "Vaccine due in three weeks, deworming to renew: the phone rings on the right day. A calendar shows everything coming up this month at a glance."
+          },
+          "medium": {
+            "fr": "Six types de rappels avec récurrence et heure d'alerte, créés via un assistant pas à pas. En formule pro, les rappels de vaccination sont générés automatiquement à la création de l'animal.",
+            "en": "Six reminder types with recurrence and alert time, created through a step-by-step wizard. On the pro plan, vaccination reminders are generated automatically when a pet is added."
+          },
+          "tech": {
+            "fr": "Notifications locales Capacitor avec deep link vers la source (rappel, activité, traitement, reproduction). Le calendrier recalcule l'historique du mois depuis les règles de récurrence plutôt que de stocker chaque occurrence.",
+            "en": "Capacitor local notifications deep-linking to their source (reminder, activity, treatment, breeding). The calendar recomputes the month's history from recurrence rules instead of storing every occurrence."
+          }
+        },
+        {
+          "title": {
+            "fr": "Partager un animal en famille",
+            "en": "Share a pet with the family"
+          },
+          "basic": {
+            "fr": "Le conjoint, le pet-sitter ou l'éleveur peuvent accéder à la même fiche. Chacun voit ce qu'il doit voir, et le pet-sitter peut cocher qu'il a donné le médicament.",
+            "en": "A partner, a pet sitter or the breeder can open the same profile. Everyone sees what they need, and the sitter can tick off that the medicine was given."
+          },
+          "medium": {
+            "fr": "Invitation par e-mail avec code de validation, trois rôles (propriétaire, membre, gardien) avec des droits différents, et transfert de propriété, par exemple quand un chiot quitte l'élevage.",
+            "en": "Email invitation with a validation code, three roles (owner, member, sitter) with different rights, and ownership transfer, for example when a puppy leaves the breeder."
+          },
+          "tech": {
+            "fr": "Matrice de droits par rôle appliquée côté API, codes à usage unique de 15 minutes, authentification JWT avec refresh token, anti-bruteforce à délai progressif et chiffrement des données sensibles dans un projet dédié.",
+            "en": "Role-based permission matrix enforced by the API, 15-minute one-time codes, JWT authentication with refresh tokens, progressive-delay brute-force protection and sensitive-data encryption in a dedicated project."
+          }
+        },
+        {
+          "title": {
+            "fr": "Un modèle économique déjà en place",
+            "en": "A business model already in place"
+          },
+          "basic": {
+            "fr": "L'application est gratuite pour un animal. Pour en suivre plusieurs ou débloquer plus de fonctions, il existe trois abonnements, avec 14 jours d'essai.",
+            "en": "The app is free for one pet. To track more of them or unlock more features, there are three subscriptions, with a 14-day free trial."
+          },
+          "medium": {
+            "fr": "Quatre formules (Découverte, Premium, Gold, Ultimate), paiement par carte sur le web et via les stores sur mobile. Un parcours guide le nouvel utilisateur après son premier animal, et des statistiques d'usage mesurent la conversion.",
+            "en": "Four plans (Discovery, Premium, Gold, Ultimate), card payment on the web and store billing on mobile. A guided flow takes new users through their first pet, and usage analytics measure conversion."
+          },
+          "tech": {
+            "fr": "Trois intégrations de paiement : Stripe Checkout, Google Play Billing et Apple StoreKit 2 avec vérification serveur et webhooks. Event tracking Umami sans données personnelles pour le funnel d'activation et de conversion.",
+            "en": "Three payment integrations: Stripe Checkout, Google Play Billing and Apple StoreKit 2 with server-side verification and webhooks. Umami event tracking with no personal data for the activation and conversion funnel."
+          }
+        },
+        {
+          "title": {
+            "fr": "Un back-office pour les élevages",
+            "en": "A back office for breeders"
+          },
+          "basic": {
+            "fr": "Les élevages reçoivent les demandes de réservation en ligne, valident les dossiers et éditent leurs factures et documents en un clic, sans recopier les informations à la main.",
+            "en": "Breeders receive booking requests online, approve files and produce their invoices and documents in one click, without retyping anything."
+          },
+          "medium": {
+            "fr": "Les formulaires de réservation de chaque élevage alimentent directement le back-office. Les documents (factures, récapitulatifs de questionnaire) sont des modèles Word que l'élevage peut modifier lui-même ; l'application les remplit et en fait des PDF.",
+            "en": "Each breeder's booking form feeds the back office directly. Documents (invoices, questionnaire summaries) are Word templates breeders can edit themselves; the app fills them in and turns them into PDFs."
+          },
+          "tech": {
+            "fr": "Génération de PDF à partir de modèles .docx à variables. Une seule codebase Angular de formulaires sert plusieurs élevages, la configuration du tenant étant injectée au runtime par l'environnement du conteneur.",
+            "en": "PDF generation from .docx templates with variables. A single Angular forms codebase serves several breeders, with the tenant configuration injected at runtime from the container environment."
+          }
+        },
+        {
+          "title": {
+            "fr": "Partout, dans toutes les langues",
+            "en": "Everywhere, in every language"
+          },
+          "basic": {
+            "fr": "Sur iPhone, Android ou ordinateur, en français, anglais, allemand, espagnol et neuf autres langues. Un guide interactif accompagne la première utilisation.",
+            "en": "On iPhone, Android or computer, in French, English, German, Spanish and nine more languages. An interactive guide helps on first use."
+          },
+          "medium": {
+            "fr": "Une seule base de code pour les trois plateformes, publiée sur l'App Store, Google Play et le web. Les traductions sont gérées dans Babelary, mon outil de traduction.",
+            "en": "One codebase for the three platforms, published on the App Store, Google Play and the web. Translations are managed in Babelary, my own translation tool."
+          },
+          "tech": {
+            "fr": "Ionic + Capacitor pour le natif, PWA servie par nginx pour le web, i18n synchronisée par le CLI Babelary, tests end-to-end Cypress, builds Bun dans des Containerfile, hot reload en dev via Podman Compose.",
+            "en": "Ionic + Capacitor for native, a PWA served by nginx for the web, i18n synced by the Babelary CLI, Cypress end-to-end tests, Bun builds in Containerfiles, hot reload in dev through Podman Compose."
+          }
+        }
+      ],
+      "impressive": {
+        "fr": [
+          "Produit commercial en production depuis 2019, avec de vrais utilisateurs payants et plus de 1 600 commits",
+          "Trois systèmes de paiement (Stripe, Google Play, Apple) intégrés et vérifiés côté serveur",
+          "Monorepo à quatre modules avec Git flow par module, changelog semver et environnements staging / prod",
+          "Back-office multi-tenant qui génère des PDF à partir de modèles Word modifiables par le client"
+        ],
+        "en": [
+          "Commercial product in production since 2019, with real paying users and more than 1,600 commits",
+          "Three payment systems (Stripe, Google Play, Apple) integrated and verified server-side",
+          "Four-module monorepo with per-module Git flow, semver changelog and staging / production environments",
+          "Multi-tenant back office generating PDFs from Word templates the customer can edit"
+        ]
+      }
+    },
+    {
+      "id": "gamerscommunity",
+      "intro": {
+        "basic": {
+          "fr": "Un réseau social pour les joueurs de jeux vidéo : on y crée sa guilde ou son équipe, on organise des événements, on discute avec ses amis. Chaque jeu (World of Warcraft, League of Legends…) a son propre espace, adapté à ses règles.",
+          "en": "A social network for video game players: create your guild or team, organise events, chat with friends. Each game (World of Warcraft, League of Legends…) has its own space, tailored to its rules."
+        },
+        "medium": {
+          "fr": "La plateforme est découpée en briques indépendantes : un socle commun (comptes, amis, messagerie, notifications, modération) et un module par jeu. Ajouter un nouveau jeu se fait en une commande, sans toucher au reste. C'est l'organisation qu'on retrouve dans les grandes entreprises tech.",
+          "en": "The platform is split into independent building blocks: a shared foundation (accounts, friends, messaging, notifications, moderation) and one module per game. Adding a new game takes one command, without touching the rest. It is how large tech companies organise their products."
+        },
+        "tech": {
+          "fr": "Neuf dépôts : microservices .NET 10 qui communiquent par RabbitMQ (RPC et événements d'intégration), Gateway avec routage typé et auth OIDC, shell Angular 21 et micro-frontends par jeu via Native Federation, packages NuGet et npm publiés par tag, stack locale complète en Podman.",
+          "en": "Nine repositories: .NET 10 microservices talking over RabbitMQ (RPC and integration events), a gateway with typed routing and OIDC auth, an Angular 21 shell and per-game micro-frontends via Native Federation, NuGet and npm packages released by tag, a full local stack on Podman."
+        }
+      },
+      "features": [
+        {
+          "title": {
+            "fr": "Guildes, équipes et événements",
+            "en": "Guilds, teams and events"
+          },
+          "basic": {
+            "fr": "On crée son groupe, on invite ses amis, on planifie les soirées de jeu et chacun indique s'il vient.",
+            "en": "Create your group, invite friends, plan game nights and let everyone say whether they are coming."
+          },
+          "medium": {
+            "fr": "Gestion des membres et des rôles, événements avec réponses de participation, fiches joueurs avec médias, mur d'activité par entité.",
+            "en": "Member and role management, events with RSVP, player sheets with media, an activity wall per entity."
+          },
+          "tech": {
+            "fr": "Chaque domaine suit composant → store → service avec signals et resources. Les fonctionnalités communes aux jeux (membership, médias, entity wall) vivent dans @bari77/gc-sdk et gc-widgets pour éviter les jumeaux entre modules.",
+            "en": "Every domain follows component → store → service with signals and resources. Features shared by games (membership, media, entity wall) live in @bari77/gc-sdk and gc-widgets to avoid twin code across modules."
+          }
+        },
+        {
+          "title": {
+            "fr": "Messagerie et notifications en direct",
+            "en": "Live messaging and notifications"
+          },
+          "basic": {
+            "fr": "Les messages et alertes arrivent instantanément, sans recharger la page.",
+            "en": "Messages and alerts arrive instantly, without reloading the page."
+          },
+          "medium": {
+            "fr": "Amis, groupes de discussion, messagerie et cloche de notifications, mis à jour en temps réel.",
+            "en": "Friends, group chats, messaging and a notification bell, updated in real time."
+          },
+          "tech": {
+            "fr": "Événements publiés sur RabbitMQ par les consumers puis poussés au front via SignalR ; dates sérialisées en UTC de bout en bout.",
+            "en": "Events published to RabbitMQ by consumers, then pushed to the front end via SignalR; dates serialised in UTC end to end."
+          }
+        },
+        {
+          "title": {
+            "fr": "Un espace sûr",
+            "en": "A safe space"
+          },
+          "basic": {
+            "fr": "Les joueurs peuvent signaler un comportement, et l'équipe de modération peut avertir ou sanctionner.",
+            "en": "Players can report behaviour, and moderators can warn or sanction."
+          },
+          "medium": {
+            "fr": "Signalements, sanctions, mise en sourdine, connexion sécurisée par un fournisseur d'identité dédié avec connexion Google.",
+            "en": "Reports, sanctions, muting, and secure sign-in through a dedicated identity provider with Google login."
+          },
+          "tech": {
+            "fr": "Authentik comme IdP OIDC (blueprints versionnés, flow d'enrôlement, source Google), Gateway qui valide les JWT et applique des scopes Public / Private par microservice, table et action.",
+            "en": "Authentik as the OIDC IdP (versioned blueprints, enrolment flow, Google source), and a gateway validating JWTs and enforcing Public / Private scopes per microservice, table and action."
+          }
+        },
+        {
+          "title": {
+            "fr": "Pensée pour plusieurs équipes",
+            "en": "Built for several teams"
+          },
+          "basic": {
+            "fr": "Le projet est organisé pour que plusieurs équipes puissent travailler chacune sur un jeu sans se gêner.",
+            "en": "The project is organised so that several teams can each work on a game without getting in each other's way."
+          },
+          "medium": {
+            "fr": "Un kit de développement, une galerie de composants publique, des règles de code communes et un modèle de projet pour démarrer un nouveau jeu en quelques minutes.",
+            "en": "A developer kit, a public component gallery, shared coding rules and a project template to start a new game in minutes."
+          },
+          "tech": {
+            "fr": "gc-create-game clone le template et renomme l'identité du jeu ; DevGateway en image GHCR et mocks MSW pour développer sans la plateforme ; lint ESLint avec règles maison ; AgentKit versionné en sous-module pour les standards et les agents IA.",
+            "en": "gc-create-game clones the template and rewrites the game's identity; DevGateway as a GHCR image and MSW mocks to develop without the platform; ESLint with custom rules; a versioned AgentKit submodule for standards and AI agents."
+          }
+        }
+      ],
+      "impressive": {
+        "fr": [
+          "Architecture microservices et micro-frontends complète, menée seul sur neuf dépôts",
+          "Socle publié en packages versionnés (NuGet, npm, image Docker) avec releases automatiques par tag",
+          "Observabilité OpenTelemetry vers le dashboard Aspire, health board et stack locale reproductible",
+          "Gouvernance d'équipe outillée : lint maison, templates, standards partagés et règles pour agents IA"
+        ],
+        "en": [
+          "Full microservice and micro-frontend architecture, built solo across nine repositories",
+          "Foundation published as versioned packages (NuGet, npm, Docker image) with automatic tag-based releases",
+          "OpenTelemetry observability into the Aspire dashboard, a health board and a reproducible local stack",
+          "Tooled team governance: custom lint, templates, shared standards and AI agent rules"
+        ]
+      }
+    },
+    {
+      "id": "vectordock",
+      "intro": {
+        "basic": {
+          "fr": "Le tableau de bord qui fait tourner tous mes sites. Il les met en ligne, les surveille jour et nuit et me prévient au moindre problème.",
+          "en": "The dashboard that runs all my websites. It puts them online, watches them day and night and warns me at the first sign of trouble."
+        },
+        "medium": {
+          "fr": "Un outil d'hébergement maison, entre Portainer et Kubernetes : il déploie les nouvelles versions sans coupure, ajoute des copies d'un site quand le trafic monte, et bloque les robots qui cherchent des failles.",
+          "en": "A home-made hosting tool, somewhere between Portainer and Kubernetes: it ships new versions with no downtime, adds copies of a site when traffic grows, and blocks bots probing for weaknesses."
+        },
+        "tech": {
+          "fr": "Orchestrateur .NET pour un hôte Docker unique : API ASP.NET Core, worker de réconciliation, état durable en SQLite, adaptateurs Docker Engine et Traefik, UI Angular. Rolling update à un réplica de surge avec sondes HTTP de disponibilité.",
+          "en": ".NET orchestrator for a single Docker host: ASP.NET Core API, reconciliation worker, durable state in SQLite, Docker Engine and Traefik adapters, Angular UI. Rolling updates with one surge replica and HTTP readiness probes."
+        }
+      },
+      "features": [
+        {
+          "title": {
+            "fr": "Mises à jour sans coupure",
+            "en": "Zero-downtime updates"
+          },
+          "basic": {
+            "fr": "Quand je publie une nouvelle version, les visiteurs ne voient aucune interruption.",
+            "en": "When I release a new version, visitors see no interruption."
+          },
+          "medium": {
+            "fr": "La nouvelle version démarre à côté de l'ancienne et ne reçoit du trafic qu'une fois prouvée en bonne santé. Retour arrière possible à tout moment.",
+            "en": "The new version starts next to the old one and only gets traffic once proven healthy. Rollback is possible at any time."
+          },
+          "tech": {
+            "fr": "Révisions immuables référencées par digest, plusieurs 2xx consécutifs requis avant routage, intention persistée avant chaque appel externe et reprise idempotente après crash grâce aux labels et noms déterministes.",
+            "en": "Immutable revisions pinned by digest, several consecutive 2xx required before routing, intent persisted before every external call and idempotent recovery after a crash thanks to labels and deterministic names."
+          }
+        },
+        {
+          "title": {
+            "fr": "S'adapter à l'affluence",
+            "en": "Scaling with demand"
+          },
+          "basic": {
+            "fr": "S'il y a soudain beaucoup de monde, l'outil s'en rend compte et renforce le site.",
+            "en": "If a crowd suddenly shows up, the tool notices and reinforces the site."
+          },
+          "medium": {
+            "fr": "Mise à l'échelle automatique selon la charge, et un bot qui alerte en cas de pic anormal.",
+            "en": "Automatic scaling based on load, and a bot that alerts on unusual spikes."
+          },
+          "tech": {
+            "fr": "Boucle de réconciliation état désiré / état observé, remplacement des instances durablement indisponibles avec backoff, alerting sur métriques de charge.",
+            "en": "Desired-versus-observed reconciliation loop, replacement of persistently unhealthy instances with backoff, alerting on load metrics."
+          }
+        },
+        {
+          "title": {
+            "fr": "Sécurité et incidents",
+            "en": "Security and incidents"
+          },
+          "basic": {
+            "fr": "Les visiteurs malveillants sont repérés et bloqués automatiquement, et chaque incident est noté.",
+            "en": "Malicious visitors are spotted and blocked automatically, and every incident is logged."
+          },
+          "medium": {
+            "fr": "Journal des incidents et des anomalies, bannissement automatique des robots qui sondent le serveur.",
+            "en": "Incident and anomaly log, automatic banning of bots probing the server."
+          },
+          "tech": {
+            "fr": "Détection des patterns de sondage et ban automatique ; une erreur Docker est traitée comme état inconnu, jamais comme une raison de supprimer ou de dépublier des routes.",
+            "en": "Probe pattern detection with automatic bans; a Docker error is treated as an unknown state, never as a reason to delete instances or unpublish routes."
+          }
+        }
+      ],
+      "impressive": {
+        "fr": [
+          "Un orchestrateur de conteneurs écrit de zéro, conçu pour survivre à un crash en pleine opération",
+          "Pensé pour ma propre infrastructure : registre d'images privé et reverse proxy Traefik"
+        ],
+        "en": [
+          "A container orchestrator written from scratch, designed to survive a crash mid-operation",
+          "Built for my own infrastructure: private image registry and Traefik reverse proxy"
+        ]
+      }
+    },
+    {
+      "id": "babelary",
+      "intro": {
+        "basic": {
+          "fr": "Un site où des traducteurs traduisent mes applications dans d'autres langues, sans rien connaître au code. C'est grâce à lui que Kert'App existe en 13 langues.",
+          "en": "A website where translators translate my apps into other languages without knowing anything about code. It is why Kert'App exists in 13 languages."
+        },
+        "medium": {
+          "fr": "Une alternative gratuite et auto-hébergée à Crowdin : je pousse les textes à traduire avec une commande, les traducteurs remplissent leurs langues, et je récupère le résultat dans l'application.",
+          "en": "A free, self-hosted alternative to Crowdin: I push the texts to translate with one command, translators fill in their languages, and I pull the result back into the app."
+        },
+        "tech": {
+          "fr": "API .NET 10 en couches (Api, Application, Core, Infrastructure) sur PostgreSQL 17 et EF Core, front Angular 21 standalone avec signals et Material, CLI .NET push / pull / status, images publiées par la CI.",
+          "en": "Layered .NET 10 API (Api, Application, Core, Infrastructure) on PostgreSQL 17 and EF Core, standalone Angular 21 front end with signals and Material, a .NET CLI for push / pull / status, images published by CI."
+        }
+      },
+      "features": [
+        {
+          "title": {
+            "fr": "Un espace pour chaque traducteur",
+            "en": "A workspace for each translator"
+          },
+          "basic": {
+            "fr": "Chaque traducteur ne voit que les langues qu'on lui a confiées.",
+            "en": "Each translator only sees the languages assigned to them."
+          },
+          "medium": {
+            "fr": "Invitations, rôles admin et traducteur, statut de chaque texte.",
+            "en": "Invitations, admin and translator roles, a status for every text."
+          },
+          "tech": {
+            "fr": "Session cookie HttpOnly pour le web, jeton Bearer révocable pour le CLI, mots de passe PBKDF2, droits par projet et par langue.",
+            "en": "HttpOnly cookie session for the web, revocable Bearer token for the CLI, PBKDF2 passwords, permissions per project and per language."
+          }
+        },
+        {
+          "title": {
+            "fr": "Synchronisé avec le code",
+            "en": "Synced with the code"
+          },
+          "basic": {
+            "fr": "Les nouvelles phrases de l'application arrivent toutes seules chez les traducteurs.",
+            "en": "New sentences from the app reach translators on their own."
+          },
+          "medium": {
+            "fr": "Une commande envoie les nouveaux textes, une autre récupère les traductions. Utilisé par Kert'App et GamersCommunity.",
+            "en": "One command sends new texts, another pulls translations. Used by Kert'App and GamersCommunity."
+          },
+          "tech": {
+            "fr": "Formats JSON imbriqué et catalogue Angular (@angular/localize) préservés, jetons d'interpolation contrôlés, fusion par langue avec vérification des clés.",
+            "en": "Nested JSON and Angular catalogue (@angular/localize) formats preserved, interpolation tokens checked, per-language merge with key validation."
+          }
+        }
+      ],
+      "impressive": {
+        "fr": [
+          "Outil interne devenu brique de mes autres produits, intégré dans leurs scripts de build"
+        ],
+        "en": [
+          "An internal tool that became a building block of my other products, wired into their build scripts"
+        ]
+      }
+    },
+    {
+      "id": "pensionflow",
+      "intro": {
+        "basic": {
+          "fr": "Une application pour les pensions qui gardent des chiens et des chats : on voit quels box sont libres, on y place les animaux et on organise le planning des arrivées et départs.",
+          "en": "An app for kennels and catteries: see which boxes are free, place the animals and plan arrivals and departures."
+        },
+        "medium": {
+          "fr": "Les clients font leur demande de réservation sur un site public, le dossier arrive par e-mail et se range dans les demandes à traiter. L'application Android se met à jour toute seule, sans passer par le Play Store.",
+          "en": "Customers send booking requests on a public website; the file arrives by email and lands in the requests to handle. The Android app updates itself, without going through the Play Store."
+        },
+        "tech": {
+          "fr": "API ASP.NET Core 10 + EF Core sur SQL Server, app Expo / React Native en TypeScript avec mises à jour OTA, site public Angular servi par nginx, auth par téléphone + PIN en JWT et clé d'API pour le site public.",
+          "en": "ASP.NET Core 10 API + EF Core on SQL Server, Expo / React Native app in TypeScript with OTA updates, public Angular site served by nginx, phone + PIN auth with JWT and an API key for the public site."
+        }
+      },
+      "features": [
+        {
+          "title": {
+            "fr": "Le plan de la pension",
+            "en": "The kennel map"
+          },
+          "basic": {
+            "fr": "Les box sont dessinés sur un plan, avec une capacité maximale.",
+            "en": "Boxes are drawn on a map, with a maximum capacity."
+          },
+          "medium": {
+            "fr": "Chaque animal est placé dans un box avec ses dates d'arrivée et de départ prévues.",
+            "en": "Each animal is placed in a box with its planned arrival and departure dates."
+          },
+          "tech": {
+            "fr": "Emplacements positionnés en X/Y, contrôle de capacité côté API, départ forcé avec note.",
+            "en": "Slots positioned in X/Y, capacity checks in the API, forced departure with a note."
+          }
+        },
+        {
+          "title": {
+            "fr": "Les réservations arrivent toutes seules",
+            "en": "Bookings come in on their own"
+          },
+          "basic": {
+            "fr": "Les clients remplissent un formulaire sur internet, et la demande apparaît dans l'application, prête à être acceptée.",
+            "en": "Customers fill in a form online, and the request shows up in the app, ready to be accepted."
+          },
+          "medium": {
+            "fr": "Le dossier complet (fiche de séjour, assurance, conditions générales) part par e-mail et la réservation se range dans les demandes à attribuer à un box.",
+            "en": "The full file (stay sheet, insurance, terms) is sent by email and the booking lands in the requests waiting for a box."
+          },
+          "tech": {
+            "fr": "Site public Angular authentifié par clé d'API, génération et envoi des pièces côté API, file des demandes non assignées.",
+            "en": "Public Angular site authenticated by API key, documents generated and sent by the API, a queue of unassigned requests."
+          }
+        },
+        {
+          "title": {
+            "fr": "Toujours à jour",
+            "en": "Always up to date"
+          },
+          "basic": {
+            "fr": "L'application se met à jour d'elle-même, sans rien installer.",
+            "en": "The app updates itself, with nothing to install."
+          },
+          "medium": {
+            "fr": "Les nouvelles versions arrivent directement sur les téléphones, sans attendre la validation du Play Store.",
+            "en": "New versions reach phones directly, without waiting for Play Store review."
+          },
+          "tech": {
+            "fr": "Mises à jour over-the-air Expo : le bundle JavaScript est publié et récupéré au lancement, le binaire natif n'est reconstruit que si nécessaire.",
+            "en": "Expo over-the-air updates: the JavaScript bundle is published and fetched at launch; the native binary is only rebuilt when needed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "adh",
+      "intro": {
+        "basic": {
+          "fr": "Un assistant pour les experts en assurance après un dégât des eaux ou un sinistre dans un immeuble : il pose les bonnes questions et indique quelle règle s'applique.",
+          "en": "An assistant for insurance experts after water damage or a claim in a building: it asks the right questions and tells which rule applies."
+        },
+        "medium": {
+          "fr": "Un arbre de questions détermine la convention entre assureurs (IRSI, CIDECOP…), puis l'outil rédige des textes prêts à coller dans le dossier. Les contrats des compagnies sont tenus à jour par ma compagne, experte du domaine.",
+          "en": "A question tree finds the agreement between insurers (IRSI, CIDECOP…), then the tool writes ready-to-paste texts for the file. Insurers' contracts are kept up to date by my partner, a domain expert."
+        },
+        "tech": {
+          "fr": "Site statique sans dépendance ni build : JavaScript natif, référentiel JSON chargé à la demande par compagnie, état du parcours dans l'URL pour le partage, navigation clavier, servi par nginx en conteneur.",
+          "en": "Static site with no dependencies or build: plain JavaScript, JSON reference data loaded per insurer on demand, journey state in the URL for sharing, keyboard navigation, served by nginx in a container."
+        }
+      },
+      "features": [
+        {
+          "title": {
+            "fr": "Un parcours de questions",
+            "en": "A guided question path"
+          },
+          "basic": {
+            "fr": "L'expert répond à quelques questions simples sur le sinistre, et l'outil lui dit qui doit prendre le dossier en charge.",
+            "en": "The expert answers a few simple questions about the claim, and the tool says who should handle it."
+          },
+          "medium": {
+            "fr": "L'arbre de décision détermine la convention (IRSI, CIDECOP, CIDEPIEC ou droit commun), l'assureur gestionnaire et la répartition. Chaque réponse peut être reprise, et le cas se partage par un simple lien.",
+            "en": "The decision tree finds the agreement (IRSI, CIDECOP, CIDEPIEC or common law), the managing insurer and the cost split. Every answer can be revisited, and a case can be shared with a simple link."
+          },
+          "tech": {
+            "fr": "Arbre de décision piloté par les données, état sérialisé dans l'URL, raccourcis clavier, mode impression dédié.",
+            "en": "Data-driven decision tree, state serialised into the URL, keyboard shortcuts, a dedicated print mode."
+          }
+        },
+        {
+          "title": {
+            "fr": "Des textes prêts à coller",
+            "en": "Ready-to-paste texts"
+          },
+          "basic": {
+            "fr": "À la fin, l'outil écrit les paragraphes du rapport ; il n'y a plus qu'à copier.",
+            "en": "At the end, the tool writes the report paragraphs; all that is left is to copy them."
+          },
+          "medium": {
+            "fr": "Un bouton Copier par onglet du logiciel d'expertise, et un formulaire de dossier qui calcule capitaux et frais selon le contrat de chaque compagnie.",
+            "en": "A Copy button for each tab of the expert software, and a claim form that computes cover and fees from each insurer's contract."
+          },
+          "tech": {
+            "fr": "Référentiel de contrats en JSON par compagnie, index construit par un script Node, chargement à la demande avec squelettes pendant l'attente.",
+            "en": "Per-insurer JSON contract reference, an index built by a Node script, on-demand loading with skeletons while waiting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kansoboard",
+      "intro": {
+        "basic": {
+          "fr": "Un tableau pour organiser ses tâches en colonnes, comme des post-its qu'on déplace.",
+          "en": "A board to organise tasks in columns, like sticky notes you move around."
+        },
+        "medium": {
+          "fr": "Projets, tableaux et cartes qui avancent d'étape en étape : une version légère et auto-hébergée des boards Azure DevOps.",
+          "en": "Projects, boards and cards moving from step to step: a light, self-hosted take on Azure DevOps boards."
+        },
+        "tech": {
+          "fr": "Application web auto-hébergée sur mon infrastructure, code source public sur GitHub.",
+          "en": "Web app self-hosted on my infrastructure, source code public on GitHub."
+        }
+      },
+      "features": []
+    },
+    {
+      "id": "rdvoptimiser",
+      "intro": {
+        "basic": {
+          "fr": "Pour ceux qui font des tournées : l'outil propose un meilleur ordre de rendez-vous pour passer moins de temps sur la route.",
+          "en": "For people doing rounds: the tool suggests a better order of appointments to spend less time on the road."
+        },
+        "medium": {
+          "fr": "On saisit les adresses et les créneaux qu'on peut déplacer, l'outil calcule les temps de trajet et réorganise la journée.",
+          "en": "Enter the addresses and the slots that can move; the tool computes travel times and reorganises the day."
+        },
+        "tech": {
+          "fr": "Application web statique publiée sur GitHub Pages : calcul des trajets et réorganisation des créneaux.",
+          "en": "Static web app published on GitHub Pages: travel-time computation and slot reordering."
+        }
+      },
+      "features": []
+    },
+    {
+      "id": "tabula",
+      "intro": {
+        "basic": {
+          "fr": "Un outil pour fouiller dans des données brutes en posant des questions simples.",
+          "en": "A tool to dig into raw data by asking simple questions."
+        },
+        "medium": {
+          "fr": "On colle un fichier JSON et on l'interroge en SQL, le langage des bases de données.",
+          "en": "Paste a JSON file and query it in SQL, the language of databases."
+        },
+        "tech": {
+          "fr": "Moteur de requêtes SQL sur JSON côté navigateur, publié sur GitHub Pages.",
+          "en": "In-browser SQL query engine over JSON, published on GitHub Pages."
+        }
+      },
+      "features": []
+    },
+    {
+      "id": "restorehub",
+      "intro": {
+        "basic": {
+          "fr": "Un logiciel qui sauvegarde automatiquement les dossiers importants d'un PC sur un serveur distant.",
+          "en": "Software that automatically backs up a PC's important folders to a remote server."
+        },
+        "medium": {
+          "fr": "On choisit les dossiers, on suit les sauvegardes depuis une page web et on restaure en cas de besoin, via SFTP.",
+          "en": "Pick folders, track backups from a web page and restore when needed, over SFTP."
+        },
+        "tech": {
+          "fr": "Outil Windows avec interface web d'administration et transfert SFTP.",
+          "en": "Windows tool with a web admin interface and SFTP transfer."
+        }
+      },
+      "features": []
+    },
+    {
+      "id": "spacemanager",
+      "intro": {
+        "basic": {
+          "fr": "Un petit logiciel qui montre ce qui prend de la place sur le disque dur.",
+          "en": "A small program that shows what takes up space on your hard drive."
+        },
+        "medium": {
+          "fr": "Il affiche l'arborescence des dossiers avec la taille de chacun, pour savoir quoi nettoyer.",
+          "en": "It shows the folder tree with each folder's size, so you know what to clean up."
+        },
+        "tech": {
+          "fr": "Outil de bureau Windows, parcours récursif de l'arborescence avec agrégation des tailles.",
+          "en": "Windows desktop tool, recursive tree walk with size aggregation."
+        }
+      },
+      "features": []
+    }
+  ]
+}

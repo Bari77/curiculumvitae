@@ -1,6 +1,8 @@
 <app-header />
 <main id="top">
-    @if (store.data()) {
+    @if (store.data() && view.view() === "showcase") {
+        <app-showcase-page />
+    } @else if (store.data()) {
         <app-hero />
         <section id="profil" class="section"><app-about /></section>
         <section id="parcours" class="section"><app-timeline /></section>

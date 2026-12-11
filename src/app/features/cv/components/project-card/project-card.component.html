@@ -62,14 +62,16 @@
             </button>
         }
     </div>
-    @if (p.links.length) {
-        <div class="links">
+    <div class="links">
+        <a class="btn more" [href]="showcaseHref" (click)="learnMore($event)">
+            {{ locale.label("learnMore") }}
+            <app-icon name="arrowRight" [size]="16" />
+        </a>
             @for (link of p.links; track link.url) {
                 <a class="btn" [href]="link.url" target="_blank" rel="noopener">
                     <app-icon [name]="linkIcon(link)" />
                     {{ linkLabel(link) }}
                 </a>
             }
-        </div>
-    }
+    </div>
 </div>

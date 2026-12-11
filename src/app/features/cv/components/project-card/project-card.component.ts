@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, ElementRef, inject, input, viewChild } from "@angular/core";
 import { LocaleStore } from "@core/i18n/locale.store";
+import { ViewStore } from "@core/navigation/view.store";
 import { UiLabelKey } from "@core/i18n/ui-labels";
 import { IconComponent } from "@shared/components/icon/icon.component";
 import { TechBadgeComponent } from "@shared/components/tech-badge/tech-badge.component";
@@ -26,6 +27,8 @@ export class ProjectCardComponent {
 
     protected readonly locale = inject(LocaleStore);
     protected readonly filter = inject(ProjectsFilterStore);
+    protected readonly view = inject(ViewStore);
+    protected readonly showcaseHref = ViewStore.showcaseHash("tech");
     protected readonly placeholderColor = computed(() => this.cvStore.tech(this.project().tech[0] ?? "").color);
     protected readonly initials = computed(() => {
         const name = this.project().name;
@@ -49,6 +52,11 @@ export class ProjectCardComponent {
 
     protected linkLabel(link: ProjectLink): string {
         return link.label ? this.locale.t(link.label) : this.locale.label(LINK_META[link.kind].label);
+    }
+
+    protected learnMore(event: Event): void {
+        event.preventDefault();
+        this.view.openShowcase("tech", this.project().id, "projets");
     }
 
     protected slide(direction: 1 | -1): void {
