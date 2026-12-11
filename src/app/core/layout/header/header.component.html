@@ -1,0 +1,26 @@
+<div class="wrap bar">
+    <a class="brand" href="#top">
+        <span class="mono">AC</span>
+        @if (cvStore.profile(); as p) {
+            <span class="name">{{ p.firstName }} {{ p.lastName }}</span>
+        }
+    </a>
+    <nav class="nav" aria-label="Sections">
+        @for (item of nav; track item.id) {
+            <a [href]="'#' + item.id">{{ locale.label(item.label) }}</a>
+        }
+    </nav>
+    <div class="actions">
+        <div class="lang" role="group" aria-label="Langue / Language">
+            <button type="button" [class.on]="locale.lang() === 'fr'" [attr.aria-pressed]="locale.lang() === 'fr'" (click)="locale.set('fr')">FR</button>
+            <button type="button" [class.on]="locale.lang() === 'en'" [attr.aria-pressed]="locale.lang() === 'en'" (click)="locale.set('en')">EN</button>
+        </div>
+        <button type="button" class="btn primary pdf" [disabled]="pdfStore.generating() || !cvStore.data()" (click)="pdfStore.download()">
+            <app-icon name="download" />
+            <span>{{ pdfStore.generating() ? locale.label("generating") : locale.label("downloadCv") }}</span>
+        </button>
+    </div>
+</div>
+@if (pdfStore.failed()) {
+    <p class="wrap notice" role="status">{{ locale.label("pdfFailed") }}</p>
+}

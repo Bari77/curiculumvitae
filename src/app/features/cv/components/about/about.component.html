@@ -1,0 +1,22 @@
+@if (store.profile(); as p) {
+    <div class="wrap grid">
+        <div class="story">
+            <h2>{{ locale.label("aboutTitle") }}</h2>
+            @for (para of locale.t(p.about); track $index) {
+                <p>{{ para }}</p>
+            }
+            <p class="status">{{ locale.t(p.status) }}</p>
+        </div>
+        <div>
+            <h3 class="sub">{{ locale.label("softSkillsTitle") }}</h3>
+            <ul class="soft">
+                @for (s of store.softSkills(); track $index) {
+                    <li class="card">
+                        <strong>{{ locale.t(s.title) }}</strong>
+                        <span>{{ locale.t(s.detail) }}</span>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+}

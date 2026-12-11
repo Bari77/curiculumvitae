@@ -1,0 +1,52 @@
+@if (store.profile(); as p) {
+    <div class="wrap hero">
+        <div class="intro">
+            <p class="role">
+                <span class="dot"></span>
+                {{ locale.t(p.title) }} · {{ p.company }}
+            </p>
+            <h1>{{ p.firstName }} <span>{{ p.lastName }}</span></h1>
+            <p class="pitch">{{ locale.t(p.pitch) }}</p>
+            <p class="meta">
+                <app-icon name="pin" [size]="16" />
+                {{ locale.t(p.location) }}
+            </p>
+            <div class="cta">
+                <a class="btn primary" href="#projets">{{ locale.label("seeProjects") }}</a>
+                <button type="button" class="btn" [disabled]="pdfStore.generating()" (click)="pdfStore.download()">
+                    <app-icon name="download" />
+                    {{ locale.label("downloadCv") }}
+                </button>
+                @if (store.contact(); as c) {
+                    <a class="btn icon" [href]="c.linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><app-icon name="linkedin" /></a>
+                    <a class="btn icon" [href]="c.github" target="_blank" rel="noopener" aria-label="GitHub"><app-icon name="github" /></a>
+                }
+            </div>
+        </div>
+        <figure class="portrait">
+            <img [src]="p.photo" [alt]="p.firstName + ' ' + p.lastName" width="460" height="460" />
+            <figcaption>
+                <strong>{{ p.codingSince }}</strong>
+                <span>→ {{ locale.label("today") }}</span>
+            </figcaption>
+        </figure>
+    </div>
+    <div class="wrap">
+        <ul class="figures">
+            <li>
+                <strong>{{ store.yearsCoding() }}</strong>
+                <span>{{ locale.label("yearsCoding") }}</span>
+            </li>
+            <li>
+                <strong>{{ store.yearsPro() }}</strong>
+                <span>{{ locale.label("yearsPro") }}</span>
+            </li>
+            @for (h of store.highlights(); track h.value) {
+                <li>
+                    <strong>{{ h.value }}</strong>
+                    <span>{{ locale.t(h.label) }}</span>
+                </li>
+            }
+        </ul>
+    </div>
+}

@@ -1,0 +1,130 @@
+:host {
+    display: block;
+}
+
+.cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.sub {
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.list {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: grid;
+        gap: 4px;
+        padding: 16px 18px;
+    }
+
+    strong {
+        font: 700 16px var(--font-title);
+    }
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14.5px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dots {
+    display: flex;
+    gap: 4px;
+
+    span {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--line);
+
+        &.on {
+            background: var(--support);
+        }
+    }
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 32px;
+    align-items: center;
+    margin-top: clamp(56px, 8vw, 96px);
+    padding: clamp(24px, 4vw, 44px);
+    border-radius: 22px;
+    background:
+        radial-gradient(80% 120% at 100% 0%, color-mix(in srgb, var(--accent) 30%, transparent), transparent 60%),
+        var(--surface);
+    border: 1px solid var(--line);
+
+    p {
+        margin-top: 12px;
+        color: var(--muted);
+        font-size: 17px;
+    }
+}
+
+.ways {
+    display: grid;
+    gap: 10px;
+}
+
+.way {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 8px 10px 8px 18px;
+    border-radius: 12px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 600;
+
+    a {
+        color: var(--ink);
+        text-decoration: none;
+        overflow-wrap: anywhere;
+    }
+
+    .ext {
+        margin-left: auto;
+        margin-right: 8px;
+        color: var(--muted);
+    }
+}
+
+a.way:hover {
+    border-color: var(--muted);
+}
+
+.copy {
+    margin-left: auto;
+    min-height: 40px;
+    font-size: 14px;
+}
+
+@media (max-width: 820px) {
+    .cols,
+    .contact {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

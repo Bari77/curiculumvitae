@@ -1,0 +1,1322 @@
+{
+  "profile": {
+    "firstName": "Alexandre",
+    "lastName": "Colombel",
+    "handle": "Bari77",
+    "birthDate": "1997-03-26",
+    "codingSince": 2009,
+    "proSince": 2016,
+    "photo": "photo.jpg",
+    "title": {
+      "fr": "Lead développeur full stack",
+      "en": "Full stack lead developer"
+    },
+    "company": "Septeo Solution Notaire",
+    "location": {
+      "fr": "Montpellier · full remote",
+      "en": "Montpellier, France · full remote"
+    },
+    "status": {
+      "fr": "En poste chez Septeo, pas en recherche active",
+      "en": "Currently at Septeo, not actively looking"
+    },
+    "pitch": {
+      "fr": "Je code depuis mes 12 ans et je n'ai jamais arrêté. Aujourd'hui lead dev sur GenapIA, le futur logiciel notarial AI-first de Septeo, je porte des produits de bout en bout : conception, architecture, code .NET et Angular, CI/CD, mise en production et exploitation. Sur mon temps perso, j'héberge et maintiens mes propres applications, dont une utilisée par plus de 1 000 personnes.",
+      "en": "I started coding at 12 and never stopped. Now lead developer on GenapIA, Septeo's upcoming AI-first notary software, I own products end to end: design, architecture, .NET and Angular code, CI/CD, release and operations. On my own time I host and run my own applications, one of them used by more than 1,000 people."
+    },
+    "about": {
+      "fr": [
+        "Mon premier programme était un site de réservation en PHP pour les expositions canines de ma mère. Ensuite sont venus les serveurs de jeu privés en C#, les plugins Minecraft en Java et mon premier rack à la maison : c'est là que j'ai appris qu'un logiciel n'existe vraiment qu'une fois en production.",
+        "Après un Bac STI2D, un BTS SIO et un Master à Epitech, tous en alternance, j'ai passé huit ans chez Hitech Software à reconstruire en web un logiciel Delphi de trente ans. Depuis 2024 chez Septeo, je suis passé de développeur à porteur de projet, puis lead dev d'une réécriture menée par une cinquantaine de personnes tech.",
+        "Ce qui me fait avancer : une architecture propre qui tient dans le temps, des équipes qui partagent les mêmes standards, et des outils que les gens utilisent vraiment."
+      ],
+      "en": [
+        "My first program was a PHP booking site for my mother's dog shows. Then came private game servers in C#, Minecraft plugins in Java and my first home rack: that is where I learned that software only really exists once it runs in production.",
+        "After a technical baccalaureate, a two-year software degree and a Master's at Epitech, all as a work-study apprentice, I spent eight years at Hitech Software rebuilding a thirty-year-old Delphi product for the web. At Septeo since 2024, I went from developer to project owner, then lead developer of a rewrite carried by about fifty tech people.",
+        "What drives me: clean architecture that lasts, teams that share the same standards, and tools people actually use."
+      ]
+    }
+  },
+  "contact": {
+    "email": "alexandre.colombel@septeo.com",
+    "linkedin": "https://www.linkedin.com/in/alexandre-c-ab7805116/",
+    "github": "https://github.com/Bari77"
+  },
+  "highlights": [
+    {
+      "value": "+1 000",
+      "label": {
+        "fr": "utilisateurs sur Kert'App, mon app perso",
+        "en": "users on Kert'App, my own app"
+      }
+    },
+    {
+      "value": "50",
+      "label": {
+        "fr": "personnes tech sur GenapIA, où je suis lead dev",
+        "en": "tech people on GenapIA, where I am lead dev"
+      }
+    },
+    {
+      "value": "9",
+      "label": {
+        "fr": "dépôts dans l'écosystème GamersCommunity",
+        "en": "repositories in the GamersCommunity ecosystem"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "id": "genapia",
+      "kind": "work",
+      "start": "2026-07",
+      "org": "Septeo Solution Notaire",
+      "title": {
+        "fr": "Lead développeur · GenapIA",
+        "en": "Lead developer · GenapIA"
+      },
+      "summary": {
+        "fr": "Réécriture de Kivia en GenapIA, le logiciel notarial AI-first qui doit remplacer iNot.",
+        "en": "Rewriting Kivia into GenapIA, the AI-first notary software that will replace iNot."
+      },
+      "bullets": {
+        "fr": [
+          "Programme d'environ 50 personnes tech, découpé en streams à valeur métier d'environ 8 personnes avec leur EM",
+          "Architecture modulaire, développement module par module",
+          "Référent technique de l'équipe : conception, revues, standards, mise en production"
+        ],
+        "en": [
+          "Programme of about 50 tech people, split into business-value streams of around 8 with their EM",
+          "Modular architecture, delivered module by module",
+          "Technical lead of the team: design, reviews, standards, releases"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "angular",
+        "typescript",
+        "sqlserver",
+        "docker"
+      ]
+    },
+    {
+      "id": "septeo-team",
+      "kind": "work",
+      "start": "2025-09",
+      "end": "2026-07",
+      "org": "Septeo Solution Notaire",
+      "title": {
+        "fr": "Développeur senior, référent technique",
+        "en": "Senior developer, technical referent"
+      },
+      "summary": {
+        "fr": "Nouvelle équipe de 7 à 8 développeurs reconstruite à partir de Cloud & SaaS.",
+        "en": "New team of 7 to 8 developers rebuilt from the Cloud & SaaS team."
+      },
+      "bullets": {
+        "fr": [
+          "Après le départ du lead dev en décembre 2025, reprise du rôle de référent auprès de l'équipe",
+          "Évolutions de Kivia en .NET et Angular"
+        ],
+        "en": [
+          "After the lead developer left in December 2025, took over as the team's go-to technical referent",
+          "Kivia features in .NET and Angular"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "angular",
+        "react"
+      ]
+    },
+    {
+      "id": "septeo-sharing",
+      "kind": "work",
+      "start": "2025-02",
+      "end": "2025-05",
+      "org": "Septeo Solution Notaire",
+      "title": {
+        "fr": "Porteur de projet et lead dev",
+        "en": "Project owner and acting lead developer"
+      },
+      "summary": {
+        "fr": "Réécriture complète du logiciel de partage de documents entre notaires et clients.",
+        "en": "Full rewrite of the document-sharing software between notaries and their clients."
+      },
+      "bullets": {
+        "fr": [
+          "Reprise de zéro, avec authentification par code à usage unique (OTP)",
+          "Encadrement d'équipes de développement en Tunisie",
+          "Porteur du projet de la conception à la livraison"
+        ],
+        "en": [
+          "Rebuilt from scratch, with one-time-password (OTP) authentication",
+          "Led development teams based in Tunisia",
+          "Owned the project from design to delivery"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "angular",
+        "sqlserver"
+      ]
+    },
+    {
+      "id": "septeo-cloud",
+      "kind": "work",
+      "start": "2024-11",
+      "end": "2025-09",
+      "org": "Septeo Solution Notaire",
+      "title": {
+        "fr": "Développeur full stack · Cloud & SaaS",
+        "en": "Full stack developer · Cloud & SaaS"
+      },
+      "summary": {
+        "fr": "Optimisation d'iNot, le logiciel des notaires, pendant le développement de sa version web Kivia.",
+        "en": "Optimising iNot, the notary desktop software, while its web version Kivia was being built."
+      },
+      "bullets": {
+        "fr": [
+          "Optimisation de parties d'iNot (.NET, WPF)",
+          "Maintenance corrective et évolutive d'iNot",
+          "Premières évolutions dans Kivia"
+        ],
+        "en": [
+          "Optimised parts of iNot (.NET, WPF)",
+          "Corrective and evolutive maintenance on iNot",
+          "First features in Kivia"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "wpf",
+        "angular"
+      ]
+    },
+    {
+      "id": "hitech-cdi",
+      "kind": "work",
+      "start": "2021-09",
+      "end": "2024-11",
+      "org": "Hitech Software",
+      "title": {
+        "fr": "Développeur full stack",
+        "en": "Full stack developer"
+      },
+      "summary": {
+        "fr": "Refonte en web d'un logiciel Delphi de 30 ans, en gardant sa base de données.",
+        "en": "Rebuilt a 30-year-old Delphi product for the web while keeping its database."
+      },
+      "bullets": {
+        "fr": [
+          "Nouvelle application Angular + API C# branchée sur la base existante",
+          "Mises en production et maintenance corrective",
+          "Fonctionnement agile"
+        ],
+        "en": [
+          "New Angular app and C# API on top of the legacy database",
+          "Production releases and corrective maintenance",
+          "Agile delivery"
+        ]
+      },
+      "tech": [
+        "angular",
+        "typescript",
+        "csharp",
+        "dotnet",
+        "sqlserver",
+        "delphi"
+      ]
+    },
+    {
+      "id": "epitech",
+      "kind": "education",
+      "start": "2018-09",
+      "end": "2021-09",
+      "org": "Epitech Toulouse",
+      "title": {
+        "fr": "Master, en alternance",
+        "en": "Master's degree, work-study"
+      },
+      "summary": {
+        "fr": "Admission parallèle, alternance chez Hitech Software jusqu'au Master 2 obtenu en 2021.",
+        "en": "Direct entry, work-study at Hitech Software until graduating in 2021."
+      },
+      "tech": [
+        "csharp",
+        "angular"
+      ]
+    },
+    {
+      "id": "bts",
+      "kind": "education",
+      "start": "2016-09",
+      "end": "2018-07",
+      "org": "Hitech Software",
+      "title": {
+        "fr": "BTS SIO option SLAM, en alternance",
+        "en": "Two-year software development degree (BTS SIO SLAM), work-study"
+      },
+      "summary": {
+        "fr": "Premiers pas en entreprise : Angular et développement d'API.",
+        "en": "First steps in a company: Angular and API development."
+      },
+      "tech": [
+        "angular",
+        "typescript",
+        "csharp"
+      ]
+    },
+    {
+      "id": "kertapp-start",
+      "kind": "side",
+      "start": "2019-10",
+      "org": "Kert'App",
+      "title": {
+        "fr": "Lancement de Kert'App",
+        "en": "Kert'App goes live"
+      },
+      "summary": {
+        "fr": "Application de gestion d'animaux créée avec ma mère, toujours maintenue aujourd'hui.",
+        "en": "Pet-management app built with my mother, still maintained today."
+      },
+      "tech": [
+        "ionic",
+        "angular",
+        "dotnet"
+      ]
+    },
+    {
+      "id": "bac",
+      "kind": "education",
+      "start": "2016-07",
+      "org": { "fr": "Baccalauréat", "en": "High school" },
+      "title": {
+        "fr": "Bac STI2D option SIN",
+        "en": "Technical baccalaureate (STI2D, digital systems)"
+      },
+      "summary": {
+        "fr": "Option systèmes d'information et numérique, orientée développement.",
+        "en": "Digital and information systems track, focused on software."
+      },
+      "tech": []
+    },
+    {
+      "id": "servers",
+      "kind": "origin",
+      "start": "2010",
+      "end": "2016",
+      "approx": true,
+      "org": {
+        "fr": "Projets perso",
+        "en": "Personal projects"
+      },
+      "title": {
+        "fr": "Serveurs de jeu et premier rack",
+        "en": "Game servers and a first rack"
+      },
+      "summary": {
+        "fr": "Serveurs privés Dofus en C#, plugins Minecraft en Java, puis un serveur privé Nostale (émulateur C#) hébergé sur mon premier rack personnel.",
+        "en": "Private Dofus servers in C#, Minecraft plugins in Java, then a private Nostale server (C# emulator) hosted on my first home rack."
+      },
+      "tech": [
+        "csharp",
+        "java",
+        "linux"
+      ]
+    },
+    {
+      "id": "first-code",
+      "kind": "origin",
+      "start": "2009",
+      "org": {
+        "fr": "À 12 ans",
+        "en": "Aged 12"
+      },
+      "title": {
+        "fr": "Première ligne de code",
+        "en": "First line of code"
+      },
+      "summary": {
+        "fr": "Un site de réservation en PHP pour les expositions canines de ma mère.",
+        "en": "A PHP booking site for my mother's dog shows."
+      },
+      "tech": [
+        "php",
+        "html5",
+        "css3"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "back",
+      "title": {
+        "fr": "Back-end",
+        "en": "Back-end"
+      },
+      "skills": [
+        {
+          "tech": "csharp",
+          "level": 5,
+          "since": 2012
+        },
+        {
+          "tech": "dotnet",
+          "level": 5,
+          "since": 2016
+        },
+        {
+          "tech": "efcore",
+          "level": 5,
+          "since": 2018
+        },
+        {
+          "tech": "rabbitmq",
+          "level": 4,
+          "since": 2025
+        },
+        {
+          "tech": "signalr",
+          "level": 3,
+          "since": 2025
+        },
+        {
+          "tech": "wpf",
+          "level": 3,
+          "since": 2024
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "title": {
+        "fr": "Front-end et mobile",
+        "en": "Front-end and mobile"
+      },
+      "skills": [
+        {
+          "tech": "angular",
+          "level": 5,
+          "since": 2016
+        },
+        {
+          "tech": "typescript",
+          "level": 5,
+          "since": 2016
+        },
+        {
+          "tech": "rxjs",
+          "level": 4,
+          "since": 2016
+        },
+        {
+          "tech": "ionic",
+          "level": 4,
+          "since": 2019
+        },
+        {
+          "tech": "react",
+          "level": 3,
+          "since": 2024
+        },
+        {
+          "tech": "expo",
+          "level": 3,
+          "since": 2026
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "fr": "Données",
+        "en": "Data"
+      },
+      "skills": [
+        {
+          "tech": "sqlserver",
+          "level": 5,
+          "since": 2016
+        },
+        {
+          "tech": "postgresql",
+          "level": 3,
+          "since": 2026
+        },
+        {
+          "tech": "sqlite",
+          "level": 3,
+          "since": 2026
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "title": {
+        "fr": "DevOps et hébergement",
+        "en": "DevOps and hosting"
+      },
+      "skills": [
+        {
+          "tech": "docker",
+          "level": 5,
+          "since": 2019
+        },
+        {
+          "tech": "githubactions",
+          "level": 4,
+          "since": 2021
+        },
+        {
+          "tech": "linux",
+          "level": 4,
+          "since": 2012
+        },
+        {
+          "tech": "traefik",
+          "level": 4,
+          "since": 2022
+        },
+        {
+          "tech": "opentelemetry",
+          "level": 3,
+          "since": 2025
+        },
+        {
+          "tech": "oidc",
+          "level": 4,
+          "since": 2025
+        }
+      ]
+    }
+  ],
+  "practices": {
+    "fr": [
+      "Clean architecture",
+      "Microservices et bus d'événements",
+      "Micro-frontends (Native Federation)",
+      "Signals et stores Angular",
+      "CI/CD et releases par tag",
+      "Packages NuGet et npm internes",
+      "Observabilité",
+      "Internationalisation",
+      "Revue de code",
+      "Méthodes agiles"
+    ],
+    "en": [
+      "Clean architecture",
+      "Microservices and event bus",
+      "Micro-frontends (Native Federation)",
+      "Angular signals and stores",
+      "CI/CD and tag-based releases",
+      "Internal NuGet and npm packages",
+      "Observability",
+      "Internationalisation",
+      "Code review",
+      "Agile delivery"
+    ]
+  },
+  "softSkills": [
+    {
+      "title": {
+        "fr": "Architecture logicielle",
+        "en": "Software architecture"
+      },
+      "detail": {
+        "fr": "Découpage modulaire, contrats clairs entre services, choix qui tiennent dans la durée.",
+        "en": "Modular boundaries, clear contracts between services, choices that last."
+      }
+    },
+    {
+      "title": {
+        "fr": "Encadrement d'équipes",
+        "en": "Team leadership"
+      },
+      "detail": {
+        "fr": "Lead dev sur un programme de 50 personnes, équipes à distance et offshore.",
+        "en": "Lead dev on a 50-person programme, remote and offshore teams."
+      }
+    },
+    {
+      "title": {
+        "fr": "Responsabilité de bout en bout",
+        "en": "End-to-end ownership"
+      },
+      "detail": {
+        "fr": "De la conception à la mise en production, puis l'exploitation de mes propres serveurs.",
+        "en": "From design to production, then running my own servers."
+      }
+    },
+    {
+      "title": {
+        "fr": "Standards et transmission",
+        "en": "Standards and mentoring"
+      },
+      "detail": {
+        "fr": "Règles partagées, lint maison, templates de projet, documentation pour embarquer une équipe.",
+        "en": "Shared rules, custom lint, project templates and docs to onboard a team."
+      }
+    },
+    {
+      "title": {
+        "fr": "Proche du métier",
+        "en": "Close to the business"
+      },
+      "detail": {
+        "fr": "Outils construits avec leurs utilisateurs : éleveurs, pensions, experts en assurance, notaires.",
+        "en": "Tools built with their users: breeders, pet boarding, insurance experts, notaries."
+      }
+    },
+    {
+      "title": {
+        "fr": "Modernisation de l'existant",
+        "en": "Legacy modernisation"
+      },
+      "detail": {
+        "fr": "Deux refontes de logiciels historiques (Delphi, iNot) sans casser l'existant.",
+        "en": "Two rewrites of legacy products (Delphi, iNot) without breaking what works."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "gamerscommunity",
+      "name": "GamersCommunity",
+      "featured": true,
+      "year": "2025",
+      "tagline": {
+        "fr": "Plateforme communautaire pour joueurs, pensée comme un produit d'entreprise.",
+        "en": "A community platform for gamers, engineered like an enterprise product."
+      },
+      "description": {
+        "fr": "Guildes, équipes, événements, messagerie, notifications, modération : une plateforme modulaire où chaque jeu est un module indépendant (front, back et base de données), branché sur un socle commun. Le projet où je suis allé le plus loin techniquement.",
+        "en": "Guilds, teams, events, messaging, notifications, moderation: a modular platform where each game is an independent module (front, back and database) plugged into a shared foundation. The project where I pushed furthest technically."
+      },
+      "highlights": {
+        "fr": [
+          "Gateway .NET : authentification OIDC/JWT et routage typé par microservice, table et action, avec des niveaux d'accès public ou privé",
+          "Communication par RabbitMQ : appels RPC entre services et bus d'événements d'intégration",
+          "Micro-frontends Angular 21 chargés via Native Federation, sans iframe",
+          "Socle partagé publié en packages : GamersCommunity.Core sur NuGet, @bari77/gc-* sur npm (SDK, UI, thème, widgets, mocks MSW, lint avec règles ESLint maison)",
+          "Création d'un nouveau jeu en une commande : npx @bari77/gc-create-game",
+          "Stack locale complète : Authentik (OIDC + Google), RabbitMQ, SQL Server, OpenTelemetry et dashboard Aspire",
+          "Releases par tag vers NuGet, npm et GHCR via GitHub Actions ; standards et règles pour agents IA partagés en sous-module"
+        ],
+        "en": [
+          ".NET gateway: OIDC/JWT authentication and typed routing per microservice, table and action, with public or private scopes",
+          "RabbitMQ messaging: RPC calls between services and an integration event bus",
+          "Angular 21 micro-frontends loaded through Native Federation, no iframes",
+          "Shared foundation published as packages: GamersCommunity.Core on NuGet, @bari77/gc-* on npm (SDK, UI, theme, widgets, MSW mocks, lint with custom ESLint rules)",
+          "A new game is scaffolded with one command: npx @bari77/gc-create-game",
+          "Full local stack: Authentik (OIDC + Google), RabbitMQ, SQL Server, OpenTelemetry and the Aspire dashboard",
+          "Tag-based releases to NuGet, npm and GHCR with GitHub Actions; engineering standards and AI agent rules shared as a submodule"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "angular",
+        "typescript",
+        "rabbitmq",
+        "sqlserver",
+        "signalr",
+        "oidc",
+        "docker",
+        "podman",
+        "opentelemetry",
+        "githubactions",
+        "nuget",
+        "npm"
+      ],
+      "links": [
+        {
+          "kind": "docs",
+          "url": "https://bari77.github.io/GamersCommunity.DevKit/",
+          "label": {
+            "fr": "Galerie de composants",
+            "en": "Component gallery"
+          }
+        },
+        {
+          "kind": "repo",
+          "url": "https://github.com/Bari77/GamersCommunity.Core"
+        }
+      ],
+      "screenshots": [],
+      "architecture": [
+        {
+          "layer": {
+            "fr": "Front",
+            "en": "Front"
+          },
+          "items": [
+            {
+              "fr": "Shell Angular 21 (signals, stores)",
+              "en": "Angular 21 shell (signals, stores)"
+            },
+            {
+              "fr": "Remotes jeux WoW, LoL via Native Federation",
+              "en": "WoW and LoL game remotes via Native Federation"
+            },
+            {
+              "fr": "Packages @bari77/gc-* : SDK, UI, thème, widgets",
+              "en": "@bari77/gc-* packages: SDK, UI, theme, widgets"
+            }
+          ]
+        },
+        {
+          "layer": {
+            "fr": "Entrée",
+            "en": "Edge"
+          },
+          "items": [
+            {
+              "fr": "Gateway .NET : JWT, routage typé, scopes",
+              "en": ".NET gateway: JWT, typed routing, scopes"
+            },
+            {
+              "fr": "Authentik : OIDC + connexion Google",
+              "en": "Authentik: OIDC + Google sign-in"
+            }
+          ]
+        },
+        {
+          "layer": {
+            "fr": "Messagerie",
+            "en": "Messaging"
+          },
+          "items": [
+            {
+              "fr": "RabbitMQ : RPC entre services",
+              "en": "RabbitMQ: RPC between services"
+            },
+            {
+              "fr": "Bus d'événements d'intégration",
+              "en": "Integration event bus"
+            },
+            {
+              "fr": "Temps réel SignalR",
+              "en": "SignalR real time"
+            }
+          ]
+        },
+        {
+          "layer": {
+            "fr": "Services",
+            "en": "Services"
+          },
+          "items": [
+            {
+              "fr": "Consumer Platform",
+              "en": "Platform consumer"
+            },
+            {
+              "fr": "Consumers par jeu (WoW, LoL, Template)",
+              "en": "One consumer per game (WoW, LoL, Template)"
+            },
+            {
+              "fr": "Socle GamersCommunity.Core (NuGet)",
+              "en": "GamersCommunity.Core foundation (NuGet)"
+            }
+          ]
+        },
+        {
+          "layer": {
+            "fr": "Données et ops",
+            "en": "Data and ops"
+          },
+          "items": [
+            {
+              "fr": "SQL Server, une base par module",
+              "en": "SQL Server, one database per module"
+            },
+            {
+              "fr": "OpenTelemetry vers Aspire",
+              "en": "OpenTelemetry to Aspire"
+            },
+            {
+              "fr": "GitHub Actions vers NuGet, npm, GHCR",
+              "en": "GitHub Actions to NuGet, npm, GHCR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kertapp",
+      "name": "Kert'App",
+      "featured": false,
+      "year": "2019",
+      "tagline": {
+        "fr": "Gestion d'animaux de compagnie, créée avec ma mère et commercialisée.",
+        "en": "Pet management app, built with my mother and sold commercially."
+      },
+      "description": {
+        "fr": "Application mobile et web pour suivre ses animaux, plus un back-office utilisé par des élevages canins pour la facturation et leurs processus internes. Des formulaires en ligne remplissent automatiquement les documents Word des élevages.",
+        "en": "Mobile and web app to keep track of your pets, plus a back office used by dog breeders for invoicing and internal processes. Online forms fill in the breeders' Word documents automatically."
+      },
+      "highlights": {
+        "fr": [
+          "Plus de 1 000 utilisateurs et 600 animaux suivis",
+          "Back-office de facturation pour élevages",
+          "Génération automatique de .docx depuis un formulaire en ligne, une app pour plusieurs élevages",
+          "Chiffrement des données sensibles, plus de 1 600 commits depuis 2019"
+        ],
+        "en": [
+          "More than 1,000 users and 600 pets tracked",
+          "Invoicing back office for breeders",
+          "Automatic .docx generation from an online form, one app serving several breeders",
+          "Sensitive data encryption, more than 1,600 commits since 2019"
+        ]
+      },
+      "tech": [
+        "ionic",
+        "angular",
+        "capacitor",
+        "dotnet",
+        "csharp",
+        "sqlserver",
+        "docker",
+        "bun",
+        "cypress"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "https://kertapp.bariserv.net/tabs/pets"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "vectordock",
+      "name": "VectorDock",
+      "featured": false,
+      "year": "2026",
+      "tagline": {
+        "fr": "Entre Portainer et Kubernetes, pour piloter ses conteneurs Docker au même endroit.",
+        "en": "Between Portainer and Kubernetes: run your Docker containers from one place."
+      },
+      "description": {
+        "fr": "Orchestrateur pour un serveur Docker : on donne l'image et le nombre d'instances, il déploie, vérifie la santé, met à jour Traefik et remplace les anciennes instances sans coupure.",
+        "en": "Orchestrator for a single Docker host: give it an image and a replica count, it deploys, health-checks, updates Traefik and rolls old instances out with no downtime."
+      },
+      "highlights": {
+        "fr": [
+          "Mise à l'échelle automatique selon la charge",
+          "Bot d'alerte en cas de pic soudain",
+          "Gestion des incidents et des anomalies",
+          "Bannissement automatique des sondes"
+        ],
+        "en": [
+          "Automatic scaling based on load",
+          "Alert bot on sudden spikes",
+          "Incident and anomaly tracking",
+          "Automatic banning of probing bots"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "sqlite",
+        "docker",
+        "traefik",
+        "angular",
+        "linux"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "https://vectordock.bariserv.net/"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "babelary",
+      "name": "Babelary",
+      "featured": false,
+      "year": "2026",
+      "tagline": {
+        "fr": "Une alternative gratuite et auto-hébergée à Crowdin.",
+        "en": "A free, self-hosted alternative to Crowdin."
+      },
+      "description": {
+        "fr": "Centralise les traductions d'un projet : les traducteurs remplissent leurs langues sur le site, le CLI pousse les clés sources et récupère les traductions. Gestion des traducteurs, des admins et des droits.",
+        "en": "Centralises a project's translations: translators fill in their languages on the site, the CLI pushes source keys and pulls translations back. Manages translators, admins and permissions."
+      },
+      "highlights": {
+        "fr": [
+          "CLI babelary push / pull",
+          "Utilisé par Kert'App et GamersCommunity"
+        ],
+        "en": [
+          "babelary push / pull CLI",
+          "Used by Kert'App and GamersCommunity"
+        ]
+      },
+      "tech": [
+        "dotnet",
+        "csharp",
+        "postgresql",
+        "angular",
+        "material",
+        "podman"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "https://babelary.bariserv.net/"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "pensionflow",
+      "name": "PensionFlow",
+      "featured": false,
+      "year": "2026",
+      "tagline": {
+        "fr": "Gestion des réservations d'une pension pour animaux, sur Android.",
+        "en": "Booking management for a pet boarding kennel, on Android."
+      },
+      "description": {
+        "fr": "Les animaux sont attribués à des box avec des limites de place, puis organisés dans un planning. Un formulaire public reçoit les demandes de réservation. L'app se met à jour toute seule, sans passer par le store.",
+        "en": "Pets are assigned to kennels with capacity limits, then organised on a schedule. A public form receives booking requests. The app updates itself without going through the store."
+      },
+      "highlights": {
+        "fr": [
+          "Mises à jour over-the-air avec Expo",
+          "Plan des box et capacité maximale",
+          "Connexion par numéro de téléphone et code PIN"
+        ],
+        "en": [
+          "Over-the-air updates with Expo",
+          "Kennel map and maximum capacity",
+          "Phone number and PIN sign-in"
+        ]
+      },
+      "tech": [
+        "expo",
+        "react",
+        "typescript",
+        "dotnet",
+        "sqlserver",
+        "angular",
+        "docker"
+      ],
+      "links": [],
+      "screenshots": []
+    },
+    {
+      "id": "adh",
+      "name": "ADH",
+      "featured": false,
+      "year": "2026",
+      "tagline": {
+        "fr": "Aide à la décision pour les experts en sinistres d'assurance.",
+        "en": "Decision support for insurance claim experts."
+      },
+      "description": {
+        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…) et produit des textes prêts à coller dans le dossier. Les contrats des compagnies sont alimentés par ma compagne, experte du domaine.",
+        "en": "A question tree finds which indemnity agreement applies (IRSI, CIDECOP…) and produces ready-to-paste text for the claim file. Insurers' contracts are maintained by my partner, a domain expert."
+      },
+      "highlights": {
+        "fr": [
+          "Aucune dépendance ni build, servi en statique",
+          "Parcours partageable par lien"
+        ],
+        "en": [
+          "No dependencies, no build, served statically",
+          "Shareable by link"
+        ]
+      },
+      "tech": [
+        "javascript",
+        "html5",
+        "css3",
+        "json",
+        "nginx",
+        "docker"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "https://adh.bariserv.net/expertise.html"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "kansoboard",
+      "name": "KansoBoard",
+      "featured": false,
+      "year": "",
+      "tagline": {
+        "fr": "Une version légère et auto-hébergée des boards Azure DevOps.",
+        "en": "A light, self-hosted take on Azure DevOps boards."
+      },
+      "description": {
+        "fr": "Projets, boards par projet, cartes et tâches qui avancent de colonne en colonne.",
+        "en": "Projects, boards per project, cards and tasks moving from column to column."
+      },
+      "tech": [
+        "angular",
+        "dotnet"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "http://kanso.bariserv.net/"
+        },
+        {
+          "kind": "repo",
+          "url": "https://github.com/Bari77/KansoBoard"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "rdvoptimiser",
+      "name": "RdvOptimiser",
+      "featured": false,
+      "year": "",
+      "tagline": {
+        "fr": "Réorganise une tournée de rendez-vous pour réduire les trajets.",
+        "en": "Reorders a round of appointments to cut travel time."
+      },
+      "description": {
+        "fr": "Pour ceux qui enchaînent des rendez-vous et peuvent les déplacer : l'outil optimise le temps de trajet et propose un nouvel ordre.",
+        "en": "For anyone doing rounds of movable appointments: it optimises travel time and suggests a new order."
+      },
+      "tech": [
+        "typescript"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "https://bari77.github.io/RdvOptimiser/"
+        },
+        {
+          "kind": "repo",
+          "url": "https://github.com/Bari77/RdvOptimiser"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "tabula",
+      "name": "Tabula",
+      "featured": false,
+      "year": "",
+      "tagline": {
+        "fr": "Interroger un JSON comme une base SQL.",
+        "en": "Query any JSON as if it were a SQL database."
+      },
+      "description": {
+        "fr": "On colle un JSON, on écrit une requête SQL, on obtient le résultat.",
+        "en": "Paste some JSON, write a SQL query, get the result."
+      },
+      "tech": [
+        "typescript",
+        "json"
+      ],
+      "links": [
+        {
+          "kind": "demo",
+          "url": "https://bari77.github.io/json-sql/"
+        },
+        {
+          "kind": "repo",
+          "url": "https://github.com/Bari77/json-sql"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "restorehub",
+      "name": "RestoreHub",
+      "featured": false,
+      "year": "",
+      "tagline": {
+        "fr": "Sauvegardes de dossiers Windows vers un SFTP, avec interface web.",
+        "en": "Windows folder backups to SFTP, with a web interface."
+      },
+      "description": {
+        "fr": "Choisir les dossiers à sauvegarder, suivre les sauvegardes et les restaurer depuis un serveur SFTP.",
+        "en": "Pick folders to back up, track backups and restore them from an SFTP server."
+      },
+      "tech": [
+        "dotnet",
+        "windows"
+      ],
+      "links": [
+        {
+          "kind": "repo",
+          "url": "https://github.com/Bari77/RestoreHub"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "spacemanager",
+      "name": "SpaceManager",
+      "featured": false,
+      "year": "",
+      "tagline": {
+        "fr": "Voir ce qui remplit son disque dur, dossier par dossier.",
+        "en": "See what fills your hard drive, folder by folder."
+      },
+      "description": {
+        "fr": "Petit outil Windows qui affiche l'arborescence des dossiers et sous-dossiers avec leur taille.",
+        "en": "Small Windows tool showing the folder tree with the size of each folder."
+      },
+      "tech": [
+        "csharp",
+        "windows"
+      ],
+      "links": [
+        {
+          "kind": "repo",
+          "url": "https://github.com/Bari77/SpaceManager"
+        }
+      ],
+      "screenshots": []
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "fr": "Français",
+        "en": "French"
+      },
+      "level": {
+        "fr": "Langue maternelle",
+        "en": "Native"
+      },
+      "score": 5
+    },
+    {
+      "name": {
+        "fr": "Anglais",
+        "en": "English"
+      },
+      "level": {
+        "fr": "Lu et écrit couramment, oral à travailler",
+        "en": "Fluent reading and writing, spoken still improving"
+      },
+      "score": 3
+    }
+  ],
+  "interests": [
+    {
+      "title": {
+        "fr": "Le développement, aussi le soir",
+        "en": "Coding, evenings included"
+      },
+      "detail": {
+        "fr": "Mes projets perso tournent sur mon propre serveur.",
+        "en": "My side projects run on my own server."
+      }
+    },
+    {
+      "title": {
+        "fr": "Jeu vidéo et esport",
+        "en": "Video games and esports"
+      },
+      "detail": {
+        "fr": "Création et gestion de guildes et d'équipes avec des objectifs esport.",
+        "en": "Building and running guilds and teams with esports goals."
+      }
+    }
+  ],
+  "techs": {
+    "dotnet": {
+      "label": ".NET",
+      "icon": "dotnetcore",
+      "color": "#512bd4"
+    },
+    "csharp": {
+      "label": "C#",
+      "icon": "csharp",
+      "color": "#9b4f96"
+    },
+    "efcore": {
+      "label": "EF Core",
+      "color": "#6d4aff"
+    },
+    "angular": {
+      "label": "Angular",
+      "icon": "angular",
+      "color": "#dd0031"
+    },
+    "react": {
+      "label": "React",
+      "icon": "react",
+      "color": "#61dafb"
+    },
+    "typescript": {
+      "label": "TypeScript",
+      "icon": "typescript",
+      "color": "#3178c6"
+    },
+    "javascript": {
+      "label": "JavaScript",
+      "icon": "javascript",
+      "color": "#f7df1e"
+    },
+    "html5": {
+      "label": "HTML",
+      "icon": "html5",
+      "color": "#e34f26"
+    },
+    "css3": {
+      "label": "CSS",
+      "icon": "css3",
+      "color": "#1572b6"
+    },
+    "php": {
+      "label": "PHP",
+      "icon": "php",
+      "color": "#777bb4"
+    },
+    "java": {
+      "label": "Java",
+      "icon": "java",
+      "color": "#ea2d2e"
+    },
+    "delphi": {
+      "label": "Delphi",
+      "icon": "delphi",
+      "color": "#ee1f35"
+    },
+    "wpf": {
+      "label": "WPF",
+      "icon": "windows",
+      "color": "#0078d4"
+    },
+    "sqlserver": {
+      "label": "SQL Server",
+      "icon": "sqlserver",
+      "color": "#cc2927"
+    },
+    "postgresql": {
+      "label": "PostgreSQL",
+      "icon": "postgresql",
+      "color": "#336791"
+    },
+    "sqlite": {
+      "label": "SQLite",
+      "icon": "sqlite",
+      "color": "#44a8e0"
+    },
+    "rabbitmq": {
+      "label": "RabbitMQ",
+      "icon": "rabbitmq",
+      "color": "#ff6600"
+    },
+    "signalr": {
+      "label": "SignalR",
+      "color": "#5c2d91"
+    },
+    "docker": {
+      "label": "Docker",
+      "icon": "docker",
+      "color": "#2496ed"
+    },
+    "podman": {
+      "label": "Podman",
+      "icon": "podman",
+      "color": "#892ca0"
+    },
+    "githubactions": {
+      "label": "GitHub Actions",
+      "icon": "githubactions",
+      "color": "#2088ff"
+    },
+    "nginx": {
+      "label": "Nginx",
+      "icon": "nginx",
+      "color": "#009639"
+    },
+    "traefik": {
+      "label": "Traefik",
+      "icon": "traefik",
+      "color": "#24a1c1"
+    },
+    "linux": {
+      "label": "Linux",
+      "icon": "linux",
+      "color": "#fcc624"
+    },
+    "ionic": {
+      "label": "Ionic",
+      "icon": "ionic",
+      "color": "#3880ff"
+    },
+    "capacitor": {
+      "label": "Capacitor",
+      "icon": "capacitor",
+      "color": "#119eff"
+    },
+    "expo": {
+      "label": "Expo",
+      "icon": "expo",
+      "color": "#c9d1d9"
+    },
+    "rxjs": {
+      "label": "RxJS",
+      "icon": "rxjs",
+      "color": "#d81b60"
+    },
+    "cypress": {
+      "label": "Cypress",
+      "icon": "cypress",
+      "color": "#69d3a7"
+    },
+    "nuget": {
+      "label": "NuGet",
+      "icon": "nuget",
+      "color": "#004880"
+    },
+    "npm": {
+      "label": "npm",
+      "icon": "npm",
+      "color": "#cb3837"
+    },
+    "bun": {
+      "label": "Bun",
+      "icon": "bun",
+      "color": "#fbf0df"
+    },
+    "opentelemetry": {
+      "label": "OpenTelemetry",
+      "icon": "opentelemetry",
+      "color": "#f5a800"
+    },
+    "oidc": {
+      "label": "OIDC / JWT",
+      "color": "#fd4b2d"
+    },
+    "windows": {
+      "label": "Windows",
+      "icon": "windows",
+      "color": "#0078d4"
+    },
+    "material": {
+      "label": "Angular Material",
+      "icon": "material",
+      "color": "#ff4081"
+    },
+    "json": {
+      "label": "JSON",
+      "icon": "json",
+      "color": "#cbcb41"
+    }
+  }
+}

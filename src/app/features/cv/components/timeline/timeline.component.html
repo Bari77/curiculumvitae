@@ -1,0 +1,52 @@
+<div class="wrap">
+    <header class="section-head">
+        <h2>{{ locale.label("journeyTitle") }}</h2>
+        <p>{{ locale.label("journeyLead") }}</p>
+    </header>
+
+    <div class="chips filters" role="group">
+        @for (f of filters; track f.id) {
+            <button type="button" class="filter" [class.on]="store.filter() === f.id" [attr.aria-pressed]="store.filter() === f.id" [attr.data-kind]="f.id" (click)="store.select(f.id)">
+                <span class="swatch"></span>
+                {{ locale.label(f.label) }}
+                <span class="n">{{ store.counts()[f.id] }}</span>
+            </button>
+        }
+    </div>
+
+    <ol class="line">
+        @for (e of store.entries(); track e.id) {
+            <li class="row" [attr.data-kind]="e.kind">
+                <div class="when">
+                    <strong>{{ start(e) }}</strong>
+                    @if (end(e); as endLabel) {
+                        <span>→ {{ endLabel }}</span>
+                    }
+                    @if (e.approx) {
+                        <em>{{ locale.label("approx") }}</em>
+                    }
+                </div>
+                <div class="rail"><span class="node"></span></div>
+                <article class="card entry">
+                    <p class="kind">{{ kindLabel(e.kind) }} · {{ locale.t(e.org) }}</p>
+                    <h3>{{ locale.t(e.title) }}</h3>
+                    <p class="summary">{{ locale.t(e.summary) }}</p>
+                    @if (e.bullets) {
+                        <ul class="bullets">
+                            @for (b of locale.t(e.bullets); track $index) {
+                                <li>{{ b }}</li>
+                            }
+                        </ul>
+                    }
+                    @if (e.tech.length) {
+                        <div class="chips">
+                            @for (t of e.tech; track t) {
+                                <app-tech-badge [id]="t" [small]="true" />
+                            }
+                        </div>
+                    }
+                </article>
+            </li>
+        }
+    </ol>
+</div>

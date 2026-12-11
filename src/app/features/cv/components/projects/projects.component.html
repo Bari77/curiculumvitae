@@ -1,0 +1,35 @@
+<div class="wrap">
+    <header class="section-head">
+        <h2>{{ locale.label("projectsTitle") }}</h2>
+        <p>{{ locale.label("projectsLead") }}</p>
+    </header>
+
+    <div class="chips filters" role="group" [attr.aria-label]="locale.label('projectsTitle')">
+        @for (t of filter.visibleTechs(); track t.id) {
+            <button type="button" class="tech" (click)="filter.toggle(t.id)" [attr.aria-pressed]="filter.isSelected(t.id)">
+                <app-tech-badge [id]="t.id" [count]="t.count" [active]="filter.isSelected(t.id)" />
+            </button>
+        }
+        @if (filter.hiddenCount() > 0 || filter.expanded()) {
+            <button type="button" class="clear" (click)="filter.toggleExpanded()">
+                {{ filter.expanded() ? locale.label("showLess") : "+" + filter.hiddenCount() + " " + locale.label("showMore") }}
+            </button>
+        }
+        @if (filter.hasFilter()) {
+            <button type="button" class="clear" (click)="filter.clear()">{{ locale.label("clearFilter") }}</button>
+        }
+    </div>
+
+    <div class="grid">
+        @if (filter.featured(); as featured) {
+            <app-project-card [project]="featured" />
+        }
+        @for (p of filter.others(); track p.id) {
+            <app-project-card [project]="p" />
+        } @empty {
+            @if (!filter.featured()) {
+                <p class="empty">{{ locale.label("noProject") }}</p>
+            }
+        }
+    </div>
+</div>

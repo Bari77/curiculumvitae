@@ -1,0 +1,62 @@
+<div class="wrap">
+    <div class="cols">
+        <div>
+            <h3 class="sub">{{ locale.label("languagesTitle") }}</h3>
+            <ul class="list">
+                @for (l of store.languages(); track $index) {
+                    <li class="card">
+                        <div class="row">
+                            <strong>{{ locale.t(l.name) }}</strong>
+                            <span class="dots" role="img" [attr.aria-label]="l.score + '/5'">
+                                @for (i of [1, 2, 3, 4, 5]; track i) {
+                                    <span [class.on]="i <= l.score"></span>
+                                }
+                            </span>
+                        </div>
+                        <span class="muted">{{ locale.t(l.level) }}</span>
+                    </li>
+                }
+            </ul>
+        </div>
+        <div>
+            <h3 class="sub">{{ locale.label("interestsTitle") }}</h3>
+            <ul class="list">
+                @for (i of store.interests(); track $index) {
+                    <li class="card">
+                        <strong>{{ locale.t(i.title) }}</strong>
+                        <span class="muted">{{ locale.t(i.detail) }}</span>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+
+    @if (store.contact(); as c) {
+        <div class="contact" id="contact">
+            <div>
+                <h2>{{ locale.label("contactTitle") }}</h2>
+                <p>{{ locale.label("contactLead") }}</p>
+            </div>
+            <div class="ways">
+                <div class="way">
+                    <app-icon name="mail" [size]="22" />
+                    <a [href]="'mailto:' + c.email">{{ c.email }}</a>
+                    <button type="button" class="btn copy" (click)="copy(c.email)">
+                        <app-icon name="copy" [size]="16" />
+                        {{ copied() ? locale.label("copied") : locale.label("copy") }}
+                    </button>
+                </div>
+                <a class="way" [href]="c.linkedin" target="_blank" rel="noopener">
+                    <app-icon name="linkedin" [size]="22" />
+                    <span>LinkedIn</span>
+                    <app-icon class="ext" name="external" [size]="16" />
+                </a>
+                <a class="way" [href]="c.github" target="_blank" rel="noopener">
+                    <app-icon name="github" [size]="22" />
+                    <span>github.com/Bari77</span>
+                    <app-icon class="ext" name="external" [size]="16" />
+                </a>
+            </div>
+        </div>
+    }
+</div>

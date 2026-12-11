@@ -1,0 +1,75 @@
+@let p = project();
+<div class="media">
+    @if (p.screenshots.length) {
+        <div class="gallery" #gallery tabindex="0" (keydown)="onKey($event)" [attr.aria-label]="p.name">
+            @for (shot of p.screenshots; track shot) {
+                <img [src]="shot" [alt]="p.name + ' ' + ($index + 1)" loading="lazy" />
+            }
+        </div>
+        @if (p.screenshots.length > 1) {
+            <div class="nav">
+                <button type="button" (click)="slide(-1)" [attr.aria-label]="locale.label('previous')"><app-icon name="arrowLeft" /></button>
+                <button type="button" (click)="slide(1)" [attr.aria-label]="locale.label('next')"><app-icon name="arrowRight" /></button>
+            </div>
+        }
+    } @else {
+        <div class="placeholder" [style.--c]="placeholderColor()">
+            <span class="initials">{{ initials() }}</span>
+            <span class="soon">{{ locale.label("screenshotSoon") }}</span>
+        </div>
+    }
+</div>
+<div class="body">
+    <div class="main">
+    @if (p.featured) {
+        <p class="flag">{{ locale.label("featured") }}</p>
+    }
+    <div class="title">
+        <h3>{{ p.name }}</h3>
+        @if (p.year) {
+            <span class="year">{{ p.year }}</span>
+        }
+    </div>
+    <p class="tagline">{{ locale.t(p.tagline) }}</p>
+    <p class="desc">{{ locale.t(p.description) }}</p>
+    @if (p.highlights) {
+        <ul class="highlights">
+            @for (h of locale.t(p.highlights); track $index) {
+                <li>{{ h }}</li>
+            }
+        </ul>
+    }
+    </div>
+    @if (p.architecture) {
+        <div class="arch">
+            <h4>{{ locale.label("archTitle") }}</h4>
+            @for (layer of p.architecture; track $index) {
+                <div class="layer">
+                    <span class="layer-name">{{ locale.t(layer.layer) }}</span>
+                    <div class="boxes">
+                        @for (item of layer.items; track $index) {
+                            <span class="box">{{ locale.t(item) }}</span>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    <div class="chips techs">
+        @for (t of p.tech; track t) {
+            <button type="button" class="tech" (click)="filter.toggle(t)" [attr.aria-pressed]="filter.isSelected(t)">
+                <app-tech-badge [id]="t" [small]="true" [active]="filter.isSelected(t)" />
+            </button>
+        }
+    </div>
+    @if (p.links.length) {
+        <div class="links">
+            @for (link of p.links; track link.url) {
+                <a class="btn" [href]="link.url" target="_blank" rel="noopener">
+                    <app-icon [name]="linkIcon(link)" />
+                    {{ linkLabel(link) }}
+                </a>
+            }
+        </div>
+    }
+</div>

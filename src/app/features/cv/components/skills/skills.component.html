@@ -1,0 +1,36 @@
+<div class="wrap">
+    <header class="section-head">
+        <h2>{{ locale.label("skillsTitle") }}</h2>
+        <p>{{ locale.label("skillsLead") }}</p>
+    </header>
+    <div class="groups">
+        @for (g of store.skillGroups(); track g.id) {
+            <section class="card group">
+                <h3>{{ locale.t(g.title) }}</h3>
+                <ul>
+                    @for (s of g.skills; track s.tech) {
+                        <li>
+                            <app-tech-badge [id]="s.tech" />
+                            <div class="meter" role="img" [attr.aria-label]="s.level + '/5'">
+                                @for (step of steps; track step) {
+                                    <span [class.on]="step <= s.level"></span>
+                                }
+                            </div>
+                            <span class="lvl">{{ locale.levelLabel(s.level) }} · {{ locale.label("since") }} {{ s.since }}</span>
+                        </li>
+                    }
+                </ul>
+            </section>
+        }
+    </div>
+    @if (store.practices(); as practices) {
+        <div class="practices">
+            <h3>{{ locale.label("practicesTitle") }}</h3>
+            <ul class="chips">
+                @for (p of locale.t(practices); track p) {
+                    <li>{{ p }}</li>
+                }
+            </ul>
+        </div>
+    }
+</div>
