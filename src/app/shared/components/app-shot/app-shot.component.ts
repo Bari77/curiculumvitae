@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, ElementRef, input, viewChild } from "@angular/core";
+import { ChangeDetectionStrategy, Component, ElementRef, inject, input, viewChild } from "@angular/core";
+import { LocaleStore } from "../../../core/i18n/locale.store";
 
 export type ShotFormat = "window" | "phone";
 
@@ -11,25 +12,25 @@ export type ShotFormat = "window" | "phone";
     changeDetection: ChangeDetectionStrategy.OnPush,
     template: `
         @if (format() === "phone") {
-            <button type="button" class="phone" (click)="open()" [attr.aria-label]="'Agrandir ' + alt()">
+            <button type="button" class="phone" (click)="open()" [attr.aria-label]="locale.label('enlarge') + ' ' + alt()">
                 <img [src]="src()" [alt]="alt()" loading="lazy" />
             </button>
         } @else {
-            <button type="button" class="window" (click)="open()" [attr.aria-label]="'Agrandir ' + alt()" [style.--focus]="focus()" [style.--zoom]="zoom()">
+            <button type="button" class="window" (click)="open()" [attr.aria-label]="locale.label('enlarge') + ' ' + alt()" [style.--focus]="focus()" [style.--zoom]="zoom()">
                 <span class="bar" aria-hidden="true">
                     <i></i><i></i><i></i>
                     <em>{{ alt() }}</em>
                 </span>
                 <span class="view">
                     <img [src]="src()" [alt]="alt()" loading="lazy" />
-                    <span class="hint" aria-hidden="true">+ Agrandir</span>
+                    <span class="hint" aria-hidden="true">+ {{ locale.label("enlarge") }}</span>
                 </span>
             </button>
         }
         <dialog #dlg class="lightbox" (click)="onBackdrop($event)">
             <div class="box">
                 <img [src]="src()" [alt]="alt()" />
-                <button type="button" class="close" (click)="close()" aria-label="Fermer">×</button>
+                <button type="button" class="close" (click)="close()" [attr.aria-label]="locale.label('close')">×</button>
             </div>
         </dialog>
     `,
@@ -269,6 +270,7 @@ export type ShotFormat = "window" | "phone";
     `,
 })
 export class AppShotComponent {
+    protected readonly locale = inject(LocaleStore);
     public readonly src = input.required<string>();
     public readonly alt = input.required<string>();
     public readonly format = input<ShotFormat>("window");

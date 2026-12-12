@@ -13,27 +13,27 @@
     },
     "company": "Septeo Solution Notaire",
     "location": {
-      "fr": "Montpellier · full remote",
-      "en": "Montpellier, France · full remote"
+      "fr": "Montpellier · télétravail complet",
+      "en": "Montpellier, France · fully remote"
     },
     "status": {
       "fr": "En poste chez Septeo, pas en recherche active",
-      "en": "Currently at Septeo, not actively looking"
+      "en": "Currently at Septeo, not actively seeking new opportunities"
     },
     "pitch": {
-      "fr": "Je code depuis mes 12 ans et je n'ai jamais arrêté. Aujourd'hui lead dev sur GenapIA, le futur logiciel notarial AI-first de Septeo, je porte des produits de bout en bout : conception, architecture, code .NET et Angular, CI/CD, mise en production et exploitation. Sur mon temps perso, j'héberge et maintiens mes propres applications, dont une utilisée par plus de 1 000 personnes.",
-      "en": "I started coding at 12 and never stopped. Now lead developer on GenapIA, Septeo's upcoming AI-first notary software, I own products end to end: design, architecture, .NET and Angular code, CI/CD, release and operations. On my own time I host and run my own applications, one of them used by more than 1,000 people."
+      "fr": "Développeur depuis l'âge de 12 ans, je suis aujourd'hui lead développeur sur GenapIA, le futur logiciel notarial de Septeo conçu autour de l'IA. Je prends en charge des produits de bout en bout : conception, architecture, développement .NET et Angular, CI/CD, mise en production et exploitation. En parallèle, je conçois, héberge et maintiens mes propres applications, dont l'une compte plus de 1 000 utilisateurs.",
+      "en": "Programming since the age of 12, I am now lead developer on GenapIA, Septeo's upcoming AI-first notarial software. I take ownership of products end to end: design, architecture, .NET and Angular development, CI/CD, release and operations. Alongside this, I build, host and maintain my own applications, one of which has more than 1,000 users."
     },
     "about": {
       "fr": [
-        "Mon premier programme était un site de réservation en PHP pour les expositions canines de ma mère. Ensuite sont venus les serveurs de jeu privés en C#, les plugins Minecraft en Java et mon premier rack à la maison : c'est là que j'ai appris qu'un logiciel n'existe vraiment qu'une fois en production.",
-        "Après un Bac STI2D, un BTS SIO et un Master à Epitech, tous en alternance, j'ai passé huit ans chez Hitech Software à reconstruire en web un logiciel Delphi de trente ans. Depuis 2024 chez Septeo, je suis passé de développeur à porteur de projet, puis lead dev d'une réécriture menée par une cinquantaine de personnes tech.",
-        "Ce qui me fait avancer : une architecture propre qui tient dans le temps, des équipes qui partagent les mêmes standards, et des outils que les gens utilisent vraiment."
+        "Mon premier programme a été un site de réservation en PHP pour les expositions canines de ma mère. Ont suivi des serveurs de jeu privés en C#, des plugins Minecraft en Java et un premier rack de serveurs personnel : c'est là que j'ai compris qu'un logiciel n'a de valeur qu'une fois en production.",
+        "Après un Bac STI2D, un BTS SIO et un Master à Epitech, tous trois en alternance, j'ai passé huit ans chez Hitech Software à refondre en application web un logiciel Delphi vieux de trente ans. Chez Septeo depuis 2024, j'ai évolué de développeur à porteur de projet, puis à lead développeur d'une refonte mobilisant une cinquantaine de collaborateurs techniques.",
+        "Ce qui me motive : une architecture propre et durable, des équipes qui partagent des standards communs, et des outils réellement utilisés."
       ],
       "en": [
-        "My first program was a PHP booking site for my mother's dog shows. Then came private game servers in C#, Minecraft plugins in Java and my first home rack: that is where I learned that software only really exists once it runs in production.",
-        "After a technical baccalaureate, a two-year software degree and a Master's at Epitech, all as a work-study apprentice, I spent eight years at Hitech Software rebuilding a thirty-year-old Delphi product for the web. At Septeo since 2024, I went from developer to project owner, then lead developer of a rewrite carried by about fifty tech people.",
-        "What drives me: clean architecture that lasts, teams that share the same standards, and tools people actually use."
+        "My first program was a PHP booking website for my mother's dog shows. It was followed by private game servers in C#, Minecraft plugins in Java and my first home server rack, where I learned that software only delivers value once it runs in production.",
+        "After a technical baccalaureate, a two-year software development degree and a Master's at Epitech, all through work-study programmes, I spent eight years at Hitech Software rebuilding a thirty-year-old Delphi product as a web application. At Septeo since 2024, I have progressed from developer to project owner, then to lead developer of a rewrite involving some fifty technical staff.",
+        "What motivates me: clean, durable architecture, teams that share common standards, and tools people genuinely use."
       ]
     }
   },
@@ -46,15 +46,15 @@
     {
       "value": "+1 000",
       "label": {
-        "fr": "utilisateurs sur Kert'App, mon app perso",
-        "en": "users on Kert'App, my own app"
+        "fr": "utilisateurs sur Kert'App, mon application personnelle",
+        "en": "users on Kert'App, my personal application"
       }
     },
     {
       "value": "50",
       "label": {
-        "fr": "personnes tech sur GenapIA, où je suis lead dev",
-        "en": "tech people on GenapIA, where I am lead dev"
+        "fr": "collaborateurs techniques sur GenapIA, dont je suis lead développeur",
+        "en": "technical staff on GenapIA, where I am lead developer"
       }
     },
     {
@@ -76,19 +76,19 @@
         "en": "Lead developer · GenapIA"
       },
       "summary": {
-        "fr": "Réécriture de Kivia en GenapIA, le logiciel notarial AI-first qui doit remplacer iNot.",
-        "en": "Rewriting Kivia into GenapIA, the AI-first notary software that will replace iNot."
+        "fr": "Refonte de Kivia en GenapIA, le logiciel notarial AI-first appelé à remplacer iNot.",
+        "en": "Rewrite of Kivia as GenapIA, the AI-first notarial software set to replace iNot."
       },
       "bullets": {
         "fr": [
-          "Programme d'environ 50 personnes tech, découpé en streams à valeur métier d'environ 8 personnes avec leur EM",
-          "Architecture modulaire, développement module par module",
-          "Référent technique de l'équipe : conception, revues, standards, mise en production"
+          "Programme d'environ 50 collaborateurs techniques, organisé en flux de valeur métier d'environ 8 personnes, chacun encadré par un Engineering Manager",
+          "Architecture modulaire, livraison module par module",
+          "Référent technique de l'équipe : conception, revues de code, standards, mises en production"
         ],
         "en": [
-          "Programme of about 50 tech people, split into business-value streams of around 8 with their EM",
+          "Programme of about 50 technical staff, organised into business value streams of around 8 people, each led by an Engineering Manager",
           "Modular architecture, delivered module by module",
-          "Technical lead of the team: design, reviews, standards, releases"
+          "Technical lead for the team: design, code reviews, standards, releases"
         ]
       },
       "tech": [
@@ -108,20 +108,20 @@
       "org": "Septeo Solution Notaire",
       "title": {
         "fr": "Développeur senior, référent technique",
-        "en": "Senior developer, technical referent"
+        "en": "Senior developer, technical point of contact"
       },
       "summary": {
-        "fr": "Nouvelle équipe de 7 à 8 développeurs reconstruite à partir de Cloud & SaaS.",
-        "en": "New team of 7 to 8 developers rebuilt from the Cloud & SaaS team."
+        "fr": "Constitution d'une nouvelle équipe de 7 à 8 développeurs, issue de l'équipe Cloud & SaaS.",
+        "en": "New team of 7 to 8 developers formed from the Cloud & SaaS team."
       },
       "bullets": {
         "fr": [
-          "Après le départ du lead dev en décembre 2025, reprise du rôle de référent auprès de l'équipe",
-          "Évolutions de Kivia en .NET et Angular"
+          "Reprise du rôle de référent technique de l'équipe après le départ du lead développeur en décembre 2025",
+          "Développement d'évolutions sur Kivia en .NET et Angular"
         ],
         "en": [
-          "After the lead developer left in December 2025, took over as the team's go-to technical referent",
-          "Kivia features in .NET and Angular"
+          "Took over as the team's technical point of contact after the lead developer left in December 2025",
+          "Developed new Kivia features in .NET and Angular"
         ]
       },
       "tech": [
@@ -142,19 +142,19 @@
         "en": "Project owner and acting lead developer"
       },
       "summary": {
-        "fr": "Réécriture complète du logiciel de partage de documents entre notaires et clients.",
-        "en": "Full rewrite of the document-sharing software between notaries and their clients."
+        "fr": "Refonte complète de la solution de partage de documents entre notaires et clients.",
+        "en": "Complete rewrite of the document-sharing solution between notaries and their clients."
       },
       "bullets": {
         "fr": [
-          "Reprise de zéro, avec authentification par code à usage unique (OTP)",
-          "Encadrement d'équipes de développement en Tunisie",
-          "Porteur du projet de la conception à la livraison"
+          "Reconstruction complète, avec authentification par code à usage unique (OTP)",
+          "Encadrement d'équipes de développement basées en Tunisie",
+          "Pilotage du projet, de la conception à la livraison"
         ],
         "en": [
-          "Rebuilt from scratch, with one-time-password (OTP) authentication",
+          "Rebuilt from the ground up, with one-time password (OTP) authentication",
           "Led development teams based in Tunisia",
-          "Owned the project from design to delivery"
+          "Owned the project from design through delivery"
         ]
       },
       "tech": [
@@ -175,19 +175,19 @@
         "en": "Full stack developer · Cloud & SaaS"
       },
       "summary": {
-        "fr": "Optimisation d'iNot, le logiciel des notaires, pendant le développement de sa version web Kivia.",
-        "en": "Optimising iNot, the notary desktop software, while its web version Kivia was being built."
+        "fr": "Optimisation d'iNot, le logiciel métier des notaires, pendant le développement de sa version web, Kivia.",
+        "en": "Optimised iNot, the notaries' desktop software, while its web version, Kivia, was under development."
       },
       "bullets": {
         "fr": [
-          "Optimisation de parties d'iNot (.NET, WPF)",
+          "Optimisation de modules d'iNot (.NET, WPF)",
           "Maintenance corrective et évolutive d'iNot",
-          "Premières évolutions dans Kivia"
+          "Premières évolutions sur Kivia"
         ],
         "en": [
-          "Optimised parts of iNot (.NET, WPF)",
-          "Corrective and evolutive maintenance on iNot",
-          "First features in Kivia"
+          "Optimised iNot modules (.NET, WPF)",
+          "Corrective maintenance and enhancements on iNot",
+          "First features delivered on Kivia"
         ]
       },
       "tech": [
@@ -208,18 +208,18 @@
         "en": "Full stack developer"
       },
       "summary": {
-        "fr": "Refonte en web d'un logiciel Delphi de 30 ans, en gardant sa base de données.",
-        "en": "Rebuilt a 30-year-old Delphi product for the web while keeping its database."
+        "fr": "Refonte en application web d'un logiciel Delphi de 30 ans, en conservant sa base de données.",
+        "en": "Rebuilt a 30-year-old Delphi product as a web application while retaining its existing database."
       },
       "bullets": {
         "fr": [
-          "Nouvelle application Angular + API C# branchée sur la base existante",
+          "Nouvelle application Angular et API C# connectées à la base de données existante",
           "Mises en production et maintenance corrective",
-          "Fonctionnement agile"
+          "Méthodologie agile"
         ],
         "en": [
-          "New Angular app and C# API on top of the legacy database",
-          "Production releases and corrective maintenance",
+          "New Angular application and C# API built on the legacy database",
+          "Production releases and bug fixing",
           "Agile delivery"
         ]
       },
@@ -243,8 +243,8 @@
         "en": "Master's degree, work-study"
       },
       "summary": {
-        "fr": "Admission parallèle, alternance chez Hitech Software jusqu'au Master 2 obtenu en 2021.",
-        "en": "Direct entry, work-study at Hitech Software until graduating in 2021."
+        "fr": "Admission parallèle ; alternance chez Hitech Software jusqu'à l'obtention du Master 2 en 2021.",
+        "en": "Direct entry; work-study at Hitech Software through to graduation in 2021."
       },
       "tech": [
         "csharp",
@@ -262,8 +262,8 @@
         "en": "Two-year software development degree (BTS SIO SLAM), work-study"
       },
       "summary": {
-        "fr": "Premiers pas en entreprise : Angular et développement d'API.",
-        "en": "First steps in a company: Angular and API development."
+        "fr": "Première expérience en entreprise : développement Angular et d'API.",
+        "en": "First professional experience: Angular and API development."
       },
       "tech": [
         "angular",
@@ -278,11 +278,11 @@
       "org": "Kert'App",
       "title": {
         "fr": "Lancement de Kert'App",
-        "en": "Kert'App goes live"
+        "en": "Launch of Kert'App"
       },
       "summary": {
-        "fr": "Application de gestion d'animaux créée avec ma mère, toujours maintenue aujourd'hui.",
-        "en": "Pet-management app built with my mother, still maintained today."
+        "fr": "Application de gestion d'animaux de compagnie créée avec ma mère, toujours maintenue à ce jour.",
+        "en": "Pet management application created with my mother, still maintained today."
       },
       "tech": [
         "ionic",
@@ -303,8 +303,8 @@
         "en": "Technical baccalaureate (STI2D, digital systems)"
       },
       "summary": {
-        "fr": "Option systèmes d'information et numérique, orientée développement.",
-        "en": "Digital and information systems track, focused on software."
+        "fr": "Spécialité systèmes d'information et numérique, orientée développement logiciel.",
+        "en": "Information and digital systems specialisation, with a software focus."
       },
       "tech": []
     },
@@ -315,12 +315,12 @@
       "end": "2016",
       "approx": true,
       "org": {
-        "fr": "Projets perso",
+        "fr": "Projets personnels",
         "en": "Personal projects"
       },
       "title": {
-        "fr": "Serveurs de jeu et premier rack",
-        "en": "Game servers and a first rack"
+        "fr": "Serveurs de jeu et premier rack personnel",
+        "en": "Game servers and a first home server rack"
       },
       "summary": {
         "fr": "Serveurs privés Dofus en C#, plugins Minecraft en Java, puis un serveur privé Nostale (émulateur C#) hébergé sur mon premier rack personnel.",
@@ -504,8 +504,8 @@
       "Microservices et bus d'événements",
       "Micro-frontends (Native Federation)",
       "Signals et stores Angular",
-      "CI/CD et releases par tag",
-      "Packages NuGet et npm internes",
+      "CI/CD et publication de versions par tag",
+      "Paquets NuGet et npm internes",
       "Observabilité",
       "Internationalisation",
       "Revue de code",
@@ -531,8 +531,8 @@
         "en": "Software architecture"
       },
       "detail": {
-        "fr": "Découpage modulaire, contrats clairs entre services, choix qui tiennent dans la durée.",
-        "en": "Modular boundaries, clear contracts between services, choices that last."
+        "fr": "Découpage modulaire, contrats clairs entre services, choix techniques pérennes.",
+        "en": "Modular boundaries, clear service contracts, long-lasting technical choices."
       }
     },
     {
@@ -541,8 +541,8 @@
         "en": "Team leadership"
       },
       "detail": {
-        "fr": "Lead dev sur un programme de 50 personnes, équipes à distance et offshore.",
-        "en": "Lead dev on a 50-person programme, remote and offshore teams."
+        "fr": "Lead développeur sur un programme de 50 personnes, encadrement d'équipes à distance et à l'étranger.",
+        "en": "Lead developer on a 50-person programme, working with remote and offshore teams."
       }
     },
     {
@@ -551,8 +551,8 @@
         "en": "End-to-end ownership"
       },
       "detail": {
-        "fr": "De la conception à la mise en production, puis l'exploitation de mes propres serveurs.",
-        "en": "From design to production, then running my own servers."
+        "fr": "De la conception à la mise en production, jusqu'à l'exploitation de mes propres serveurs.",
+        "en": "From design to production, through to running my own servers."
       }
     },
     {
@@ -561,18 +561,18 @@
         "en": "Standards and mentoring"
       },
       "detail": {
-        "fr": "Règles partagées, lint maison, templates de projet, documentation pour embarquer une équipe.",
-        "en": "Shared rules, custom lint, project templates and docs to onboard a team."
+        "fr": "Conventions partagées, règles de lint sur mesure, modèles de projet et documentation pour faciliter l'intégration d'une équipe.",
+        "en": "Shared conventions, custom lint rules, project templates and documentation to onboard teams."
       }
     },
     {
       "title": {
-        "fr": "Proche du métier",
-        "en": "Close to the business"
+        "fr": "Proximité avec le métier",
+        "en": "Business focus"
       },
       "detail": {
-        "fr": "Outils construits avec leurs utilisateurs : éleveurs, pensions, experts en assurance, notaires.",
-        "en": "Tools built with their users: breeders, pet boarding, insurance experts, notaries."
+        "fr": "Outils conçus avec leurs utilisateurs : éleveurs, pensions pour animaux, experts en assurance, notaires.",
+        "en": "Tools designed with their end users: breeders, pet boarding facilities, insurance experts, notaries."
       }
     },
     {
@@ -581,8 +581,8 @@
         "en": "Legacy modernisation"
       },
       "detail": {
-        "fr": "Deux refontes de logiciels historiques (Delphi, iNot) sans casser l'existant.",
-        "en": "Two rewrites of legacy products (Delphi, iNot) without breaking what works."
+        "fr": "Deux refontes de logiciels historiques (Delphi, iNot) menées sans régression sur l'existant.",
+        "en": "Two legacy product rewrites (Delphi, iNot) delivered without regressions."
       }
     }
   ],
@@ -593,31 +593,31 @@
       "featured": true,
       "year": "2025",
       "tagline": {
-        "fr": "Plateforme communautaire pour joueurs, pensée comme un produit d'entreprise.",
-        "en": "A community platform for gamers, engineered like an enterprise product."
+        "fr": "Plateforme communautaire pour joueurs, conçue selon les standards d'un produit d'entreprise.",
+        "en": "A community platform for gamers, engineered to enterprise standards."
       },
       "description": {
-        "fr": "Guildes, équipes, événements, messagerie, notifications, modération : une plateforme modulaire où chaque jeu est un module indépendant (front, back et base de données), branché sur un socle commun. Le projet où je suis allé le plus loin techniquement.",
-        "en": "Guilds, teams, events, messaging, notifications, moderation: a modular platform where each game is an independent module (front, back and database) plugged into a shared foundation. The project where I pushed furthest technically."
+        "fr": "Guildes, équipes, événements, messagerie, notifications, modération : une plateforme modulaire dans laquelle chaque jeu constitue un module indépendant (front-end, back-end et base de données) reposant sur un socle commun. Mon projet le plus abouti sur le plan technique.",
+        "en": "Guilds, teams, events, messaging, notifications, moderation: a modular platform where each game is an independent module (front end, back end and database) built on a shared foundation. My most technically advanced project."
       },
       "highlights": {
         "fr": [
-          "Gateway .NET : authentification OIDC/JWT et routage typé par microservice, table et action, avec des niveaux d'accès public ou privé",
-          "Communication par RabbitMQ : appels RPC entre services et bus d'événements d'intégration",
+          "Passerelle API .NET : authentification OIDC/JWT et routage typé par microservice, table et action, avec niveaux d'accès public ou privé",
+          "Communication via RabbitMQ : appels RPC entre services et bus d'événements d'intégration",
           "Micro-frontends Angular 21 chargés via Native Federation, sans iframe",
-          "Socle partagé publié en packages : GamersCommunity.Core sur NuGet, @bari77/gc-* sur npm (SDK, UI, thème, widgets, mocks MSW, lint avec règles ESLint maison)",
-          "Création d'un nouveau jeu en une commande : npx @bari77/gc-create-game",
-          "Stack locale complète : Authentik (OIDC + Google), RabbitMQ, SQL Server, OpenTelemetry et dashboard Aspire",
-          "Releases par tag vers NuGet, npm et GHCR via GitHub Actions ; standards et règles pour agents IA partagés en sous-module"
+          "Socle commun publié sous forme de paquets : GamersCommunity.Core sur NuGet, @bari77/gc-* sur npm (SDK, UI, thème, widgets, simulations d'API MSW, configuration ESLint avec règles sur mesure)",
+          "Création d'un nouveau module de jeu en une seule commande : npx @bari77/gc-create-game",
+          "Environnement local complet : Authentik (OIDC + Google), RabbitMQ, SQL Server, OpenTelemetry et tableau de bord Aspire",
+          "Publication automatisée par tag vers NuGet, npm et GHCR via GitHub Actions ; standards d'ingénierie et règles pour agents IA partagés en sous-module Git"
         ],
         "en": [
-          ".NET gateway: OIDC/JWT authentication and typed routing per microservice, table and action, with public or private scopes",
-          "RabbitMQ messaging: RPC calls between services and an integration event bus",
+          ".NET API gateway: OIDC/JWT authentication and typed routing per microservice, table and action, with public or private access scopes",
+          "Messaging over RabbitMQ: RPC calls between services and an integration event bus",
           "Angular 21 micro-frontends loaded through Native Federation, no iframes",
-          "Shared foundation published as packages: GamersCommunity.Core on NuGet, @bari77/gc-* on npm (SDK, UI, theme, widgets, MSW mocks, lint with custom ESLint rules)",
-          "A new game is scaffolded with one command: npx @bari77/gc-create-game",
-          "Full local stack: Authentik (OIDC + Google), RabbitMQ, SQL Server, OpenTelemetry and the Aspire dashboard",
-          "Tag-based releases to NuGet, npm and GHCR with GitHub Actions; engineering standards and AI agent rules shared as a submodule"
+          "Shared foundation published as packages: GamersCommunity.Core on NuGet, @bari77/gc-* on npm (SDK, UI, theme, widgets, MSW API mocks, ESLint configuration with custom rules)",
+          "New game modules scaffolded with a single command: npx @bari77/gc-create-game",
+          "Full local environment: Authentik (OIDC + Google), RabbitMQ, SQL Server, OpenTelemetry and the Aspire dashboard",
+          "Tag-based releases to NuGet, npm and GHCR via GitHub Actions; engineering standards and AI agent rules shared as a Git submodule"
         ]
       },
       "tech": [
@@ -654,8 +654,8 @@
       "architecture": [
         {
           "layer": {
-            "fr": "Front",
-            "en": "Front"
+            "fr": "Front-end",
+            "en": "Front end"
           },
           "items": [
             {
@@ -663,7 +663,7 @@
               "en": "Angular 21 shell (signals, stores)"
             },
             {
-              "fr": "Remotes jeux WoW, LoL via Native Federation",
+              "fr": "Modules distants par jeu (WoW, LoL) via Native Federation",
               "en": "WoW and LoL game remotes via Native Federation"
             },
             {
@@ -674,13 +674,13 @@
         },
         {
           "layer": {
-            "fr": "Entrée",
-            "en": "Edge"
+            "fr": "Point d'entrée",
+            "en": "Entry point"
           },
           "items": [
             {
-              "fr": "Gateway .NET : JWT, routage typé, scopes",
-              "en": ".NET gateway: JWT, typed routing, scopes"
+              "fr": "Passerelle .NET : JWT, routage typé, périmètres d'accès",
+              "en": ".NET gateway: JWT, typed routing, access scopes"
             },
             {
               "fr": "Authentik : OIDC + connexion Google",
@@ -703,8 +703,8 @@
               "en": "Integration event bus"
             },
             {
-              "fr": "Temps réel SignalR",
-              "en": "SignalR real time"
+              "fr": "Temps réel avec SignalR",
+              "en": "Real-time updates with SignalR"
             }
           ]
         },
@@ -715,12 +715,12 @@
           },
           "items": [
             {
-              "fr": "Consumer Platform",
-              "en": "Platform consumer"
+              "fr": "Service consommateur Platform",
+              "en": "Platform consumer service"
             },
             {
-              "fr": "Consumers par jeu (WoW, LoL, Template)",
-              "en": "One consumer per game (WoW, LoL, Template)"
+              "fr": "Un service consommateur par jeu (WoW, LoL, Template)",
+              "en": "One consumer service per game (WoW, LoL, Template)"
             },
             {
               "fr": "Socle GamersCommunity.Core (NuGet)",
@@ -743,8 +743,8 @@
               "en": "OpenTelemetry to Aspire"
             },
             {
-              "fr": "GitHub Actions vers NuGet, npm, GHCR",
-              "en": "GitHub Actions to NuGet, npm, GHCR"
+              "fr": "Publication via GitHub Actions vers NuGet, npm, GHCR",
+              "en": "Releases via GitHub Actions to NuGet, npm, GHCR"
             }
           ]
         }
@@ -756,28 +756,28 @@
       "featured": false,
       "year": "2019",
       "tagline": {
-        "fr": "Gestion d'animaux de compagnie, créée avec ma mère et commercialisée.",
-        "en": "Pet management app, built with my mother and sold commercially."
+        "fr": "Application de gestion d'animaux de compagnie, créée avec ma mère et commercialisée.",
+        "en": "Pet management application, created with my mother and sold commercially."
       },
       "description": {
-        "fr": "Application mobile et web pour suivre ses animaux, plus un back-office utilisé par des élevages canins pour la facturation et leurs processus internes. Le back-office génère des PDF à partir de modèles .docx à variables : factures, récapitulatifs de questionnaire, etc.",
-        "en": "Mobile and web app to keep track of your pets, plus a back office used by dog breeders for invoicing and internal processes. The back office generates PDFs from .docx templates with variables: invoices, questionnaire summaries and more."
+        "fr": "Application mobile et web de suivi des animaux, complétée par un back-office utilisé par des élevages canins pour la facturation et leurs processus internes. Le back-office génère des PDF à partir de modèles .docx paramétrables : factures, récapitulatifs de questionnaires, etc.",
+        "en": "Mobile and web application for tracking pets, complemented by a back office used by dog breeders for invoicing and internal processes. The back office generates PDFs from parameterised .docx templates: invoices, questionnaire summaries and more."
       },
       "highlights": {
         "fr": [
           "Plus de 1 000 utilisateurs et 600 animaux suivis",
           "Back-office de facturation pour élevages",
-          "Génération de PDF depuis des modèles .docx à variables (factures, récapitulatifs de questionnaire)",
-          "Formulaires en ligne : une seule app pour plusieurs élevages",
-          "Git structuré en monorepo : une branche par module (front, back, back-office, formulaires), conventions de branches strictes, changelog semver tenu à jour",
+          "Génération de PDF à partir de modèles .docx paramétrables (factures, récapitulatifs de questionnaires)",
+          "Formulaires en ligne : une seule application au service de plusieurs élevages",
+          "Monorepo Git structuré : une branche par module (front-end, back-end, back-office, formulaires), conventions de nommage strictes, journal des modifications semver tenu à jour",
           "Chiffrement des données sensibles, plus de 1 600 commits depuis 2019"
         ],
         "en": [
           "More than 1,000 users and 600 pets tracked",
           "Invoicing back office for breeders",
-          "PDF generation from .docx templates with variables (invoices, questionnaire summaries)",
+          "PDF generation from parameterised .docx templates (invoices, questionnaire summaries)",
           "Online forms: one app serving several breeders",
-          "Structured monorepo Git flow: one branch per module (front, back, back office, forms), strict branch conventions, semver changelog kept up to date",
+          "Structured Git monorepo: one branch per module (front end, back end, back office, forms), strict branch naming conventions, up-to-date semver changelog",
           "Sensitive data encryption, more than 1,600 commits since 2019"
         ]
       },
@@ -809,23 +809,23 @@
       "featured": false,
       "year": "2026",
       "tagline": {
-        "fr": "Entre Portainer et Kubernetes, pour piloter ses conteneurs Docker au même endroit.",
-        "en": "Between Portainer and Kubernetes: run your Docker containers from one place."
+        "fr": "À mi-chemin entre Portainer et Kubernetes, pour piloter des conteneurs Docker depuis une interface unique.",
+        "en": "Halfway between Portainer and Kubernetes: manage Docker containers from a single interface."
       },
       "description": {
-        "fr": "Orchestrateur pour un serveur Docker : on donne l'image et le nombre d'instances, il déploie, vérifie la santé, met à jour Traefik et remplace les anciennes instances sans coupure.",
-        "en": "Orchestrator for a single Docker host: give it an image and a replica count, it deploys, health-checks, updates Traefik and rolls old instances out with no downtime."
+        "fr": "Orchestrateur pour serveur Docker : à partir d'une image et d'un nombre d'instances, il déploie, contrôle l'état de santé, met à jour Traefik et remplace les anciennes instances sans interruption de service.",
+        "en": "Orchestrator for a single Docker host: given an image and a replica count, it deploys, runs health checks, updates Traefik and replaces old instances with zero downtime."
       },
       "highlights": {
         "fr": [
-          "Ouverture ou retrait automatique selon la charge (seuils à 80 % et 40 %)",
-          "Bot d'alerte en cas de pic soudain",
-          "Gestion des incidents et des anomalies",
-          "Bannissement automatique des sondes"
+          "Ajout ou retrait automatique d'instances selon la charge (seuils de 80 % et 40 %)",
+          "Bot d'alerte en cas de pic de charge soudain",
+          "Suivi des incidents et des anomalies",
+          "Bannissement automatique des robots de sondage"
         ],
         "en": [
           "Automatic scale-out and scale-in based on load (80% and 40% thresholds)",
-          "Alert bot on sudden spikes",
+          "Alert bot for sudden load spikes",
           "Incident and anomaly tracking",
           "Automatic banning of probing bots"
         ]
@@ -861,18 +861,18 @@
         "en": "A free, self-hosted alternative to Crowdin."
       },
       "description": {
-        "fr": "Centralise les traductions d'un projet : les traducteurs remplissent leurs langues sur le site, le CLI pousse les clés sources et récupère les traductions. Gestion des traducteurs, des admins et des droits.",
-        "en": "Centralises a project's translations: translators fill in their languages on the site, the CLI pushes source keys and pulls translations back. Manages translators, admins and permissions."
+        "fr": "Centralise les traductions d'un projet : les traducteurs complètent leurs langues sur la plateforme, tandis que l'outil en ligne de commande (CLI) envoie les clés sources et récupère les traductions. Gestion des traducteurs, des administrateurs et des droits d'accès.",
+        "en": "Centralises a project's translations: translators complete their languages on the platform, while the CLI pushes source keys and pulls translations back. Manages translators, administrators and access rights."
       },
       "highlights": {
         "fr": [
-          "CLI babelary push / pull",
-          "Kert'App Front : 15 360 libellés traduits en 12 langues, à 100 %",
+          "Outil en ligne de commande : babelary push / pull",
+          "Kert'App Front : 15 360 libellés traduits à 100 % dans 12 langues",
           "7 projets suivis, dont Kert'App et GamersCommunity"
         ],
         "en": [
-          "babelary push / pull CLI",
-          "Kert'App Front: 15,360 strings translated into 12 languages, 100%",
+          "Command-line tool: babelary push / pull",
+          "Kert'App Front: 15,360 strings, 100% translated into 12 languages",
           "7 projects tracked, including Kert'App and GamersCommunity"
         ]
       },
@@ -903,15 +903,15 @@
       "year": "2026",
       "tagline": {
         "fr": "Gestion des réservations d'une pension pour animaux, sur Android.",
-        "en": "Booking management for a pet boarding kennel, on Android."
+        "en": "Booking management for a pet boarding facility, on Android."
       },
       "description": {
-        "fr": "Les animaux sont attribués à des box avec des limites de place, puis organisés dans un planning. Un formulaire public reçoit les demandes de réservation. L'app se met à jour toute seule, sans passer par le store.",
-        "en": "Pets are assigned to kennels with capacity limits, then organised on a schedule. A public form receives booking requests. The app updates itself without going through the store."
+        "fr": "Les animaux sont affectés à des box dans la limite de leur capacité, puis organisés dans un planning. Un formulaire public recueille les demandes de réservation. L'application se met à jour automatiquement, sans passer par le Play Store.",
+        "en": "Animals are assigned to kennels within capacity limits, then organised on a schedule. A public form collects booking requests. The app updates itself automatically, bypassing the Play Store."
       },
       "highlights": {
         "fr": [
-          "Mises à jour over-the-air avec Expo",
+          "Mises à jour à distance (OTA) avec Expo",
           "Plan des box et capacité maximale",
           "Connexion par numéro de téléphone et code PIN"
         ],
@@ -946,17 +946,17 @@
         "en": "Decision support for insurance claim experts."
       },
       "description": {
-        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…), puis un formulaire d'expertise calcule capitaux et frais selon le contrat, et produit des textes prêts à coller dans le dossier. Les contrats des compagnies sont alimentés par ma compagne, experte du domaine.",
-        "en": "A question tree finds which indemnity agreement applies (IRSI, CIDECOP…), then an expertise form computes capital and costs from the contract and produces ready-to-paste texts for the claim file. Insurers' contracts are maintained by my partner, a domain expert."
+        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…), puis un formulaire d'expertise calcule les capitaux et les frais selon le contrat et produit des textes prêts à intégrer au dossier. Les contrats des compagnies sont renseignés par ma compagne, experte du domaine.",
+        "en": "A question tree determines the applicable indemnity agreement (IRSI, CIDECOP…), then an assessment form calculates sums insured and costs from the contract and produces ready-to-use text for the claim file. Insurers' contracts are maintained by my partner, a domain expert."
       },
       "highlights": {
         "fr": [
-          "Aucune dépendance ni build, servi en statique",
+          "Aucune dépendance ni étape de build, site statique",
           "Parcours partageable par lien"
         ],
         "en": [
-          "No dependencies, no build, served statically",
-          "Shareable by link"
+          "No dependencies, no build step, served as a static site",
+          "Assessment path shareable via link"
         ]
       },
       "tech": [
@@ -989,8 +989,8 @@
         "en": "A self-hosted Kanban board to track the tasks of my projects."
       },
       "description": {
-        "fr": "Projets, tableaux par projet, cartes numérotées qui avancent de colonne en colonne (New, Ready to dev, In progress, Dev Done, Testing). Je m'en sers pour suivre le développement de Kert'App.",
-        "en": "Projects, a board per project, numbered cards moving across columns (New, Ready to dev, In progress, Dev Done, Testing). I use it to track Kert'App's development."
+        "fr": "Projets, tableaux par projet, cartes numérotées progressant de colonne en colonne (New, Ready to dev, In progress, Dev Done, Testing). Je l'utilise pour piloter le développement de Kert'App.",
+        "en": "Projects, a board per project, numbered cards moving across columns (New, Ready to dev, In progress, Dev Done, Testing). I use it to manage Kert'App's development."
       },
       "tech": [
         "angular",
@@ -1018,12 +1018,12 @@
       "featured": false,
       "year": "",
       "tagline": {
-        "fr": "Réorganise une tournée de rendez-vous pour réduire les trajets, sans rien oublier.",
-        "en": "Reorders a round of appointments to cut travel time, without forgetting anything."
+        "fr": "Réorganise une tournée de rendez-vous pour réduire les temps de trajet, sans en oublier aucun.",
+        "en": "Reorders a round of appointments to minimise travel time, without missing any."
       },
       "description": {
-        "fr": "Pour ceux qui enchaînent des rendez-vous à Paris ou ailleurs : on saisit les adresses, la durée de chaque rendez-vous et ses horaires imposés ou flexibles. L'outil calcule la tournée sur une carte, et propose un nouvel ordre qui réduit le temps de trajet et les temps d'attente, avec la comparaison avec l'ordre initial.",
-        "en": "For anyone chaining appointments in Paris or elsewhere: enter the addresses, each appointment's duration, and whether its time is fixed or flexible. The tool plans the round on a map and suggests a new order that cuts travel and waiting time, with a comparison against your original order."
+        "fr": "Destiné aux personnes qui enchaînent les rendez-vous, à Paris ou ailleurs : on saisit les adresses, la durée de chaque rendez-vous et ses horaires, imposés ou flexibles. L'outil trace la tournée sur une carte et propose un nouvel ordre qui réduit les temps de trajet et d'attente, comparé à l'ordre initial.",
+        "en": "Designed for anyone with back-to-back appointments, in Paris or elsewhere: enter the addresses, each appointment's duration, and whether its time slot is fixed or flexible. The tool maps out the round and suggests a new order that reduces travel and waiting time, compared with the original order."
       },
       "tech": [
         "typescript",
@@ -1045,16 +1045,16 @@
       ],
       "highlights": {
         "fr": [
-          "Carte interactive Leaflet et OpenStreetMap, avec l'itinéraire tracé",
+          "Carte interactive Leaflet et OpenStreetMap avec tracé de l'itinéraire",
           "Heures imposées ou flexibles, durée propre à chaque rendez-vous",
-          "Comparaison avec l'ordre saisi : trajet, distance et attente gagnés",
-          "Export de la tournée en .ics pour l'agenda, ouverture dans Google Maps"
+          "Comparaison avec l'ordre saisi : gains en temps de trajet, distance et attente",
+          "Export de la tournée au format .ics pour l'agenda, ouverture dans Google Maps"
         ],
         "en": [
-          "Interactive Leaflet and OpenStreetMap map, with the route drawn",
+          "Interactive Leaflet and OpenStreetMap map with the route plotted",
           "Fixed or flexible times, a duration for each appointment",
-          "Comparison with your original order: travel, distance and waiting saved",
-          "Export the round as .ics for your calendar, open it in Google Maps"
+          "Comparison with the original order: travel time, distance and waiting time saved",
+          "Export the round to .ics for your calendar, or open it in Google Maps"
         ]
       },
       "shotFocus": "50% 40%",
@@ -1066,12 +1066,12 @@
       "featured": false,
       "year": "",
       "tagline": {
-        "fr": "Interroger un JSON comme une base SQL.",
+        "fr": "Interroger un fichier JSON comme une base de données SQL.",
         "en": "Query any JSON as if it were a SQL database."
       },
       "description": {
-        "fr": "On colle un JSON, on écrit une requête SQL, on obtient le résultat.",
-        "en": "Paste some JSON, write a SQL query, get the result."
+        "fr": "Collez un JSON, rédigez une requête SQL, obtenez le résultat.",
+        "en": "Paste JSON, write a SQL query, get the result."
       },
       "tech": [
         "typescript",
@@ -1092,14 +1092,14 @@
       ],
       "highlights": {
         "fr": [
-          "Schéma détecté automatiquement, requêtes sauvegardées",
-          "Résultats copiables en texte, Markdown ou TSV",
-          "Interface en français et en anglais"
+          "Détection automatique du schéma, sauvegarde des requêtes",
+          "Résultats copiables au format texte, Markdown ou TSV",
+          "Interface bilingue français / anglais"
         ],
         "en": [
-          "Schema detected automatically, saved queries",
-          "Results copyable as text, Markdown or TSV",
-          "Interface in French and English"
+          "Automatic schema detection, saved queries",
+          "Results can be copied as text, Markdown or TSV",
+          "Bilingual interface (French / English)"
         ]
       },
       "shotFocus": "62% 18%",
@@ -1115,7 +1115,7 @@
         "en": "Scheduled FTP backups of my Windows folders, with a web interface."
       },
       "description": {
-        "fr": "Des tâches de sauvegarde automatiques (par exemple toutes les 6 h) sur plusieurs dossiers, avec le statut de la dernière exécution, les journaux et la restauration en un clic.",
+        "fr": "Tâches de sauvegarde automatiques (par exemple toutes les 6 heures) sur plusieurs dossiers, avec statut de la dernière exécution, journaux et restauration en un clic.",
         "en": "Automatic backup jobs (for example every 6 hours) across several folders, with the status of the last run, logs and one-click restore."
       },
       "tech": [
@@ -1152,12 +1152,12 @@
       "featured": false,
       "year": "",
       "tagline": {
-        "fr": "Voir ce qui remplit son disque dur, dossier par dossier.",
-        "en": "See what fills your hard drive, folder by folder."
+        "fr": "Visualiser l'occupation du disque dur, dossier par dossier.",
+        "en": "Visualise hard drive usage, folder by folder."
       },
       "description": {
-        "fr": "Application de bureau Windows : elle analyse un lecteur et affiche l'arborescence avec la taille de chaque dossier et une barre de proportion, pour repérer en un coup d'œil ce qui prend la place.",
-        "en": "Windows desktop app: it scans a drive and shows the folder tree with each folder's size and a proportion bar, so you can spot what takes up space at a glance."
+        "fr": "Application de bureau Windows qui analyse un lecteur et affiche l'arborescence avec la taille de chaque dossier et une barre de proportion, pour identifier en un coup d'œil ce qui occupe l'espace.",
+        "en": "Windows desktop application that scans a drive and displays the folder tree with each folder's size and a proportion bar, to identify at a glance what is using space."
       },
       "tech": [
         "csharp",
@@ -1194,8 +1194,8 @@
         "en": "English"
       },
       "level": {
-        "fr": "Lu et écrit couramment, oral à travailler",
-        "en": "Fluent reading and writing, spoken still improving"
+        "fr": "Lu et écrit couramment, expression orale en progression",
+        "en": "Fluent in reading and writing; spoken English improving"
       },
       "score": 3
     }
@@ -1203,21 +1203,21 @@
   "interests": [
     {
       "title": {
-        "fr": "Le développement, aussi le soir",
-        "en": "Coding, evenings included"
+        "fr": "Projets de développement personnels",
+        "en": "Personal software projects"
       },
       "detail": {
-        "fr": "Mes projets perso tournent sur mon propre serveur.",
-        "en": "My side projects run on my own server."
+        "fr": "Conception et hébergement de mes propres applications sur mon serveur.",
+        "en": "Designing and hosting my own applications on my own server."
       }
     },
     {
       "title": {
-        "fr": "Jeu vidéo et esport",
+        "fr": "Jeux vidéo et esport",
         "en": "Video games and esports"
       },
       "detail": {
-        "fr": "Création et gestion de guildes et d'équipes avec des objectifs esport.",
+        "fr": "Création et gestion de guildes et d'équipes à objectifs compétitifs (esport).",
         "en": "Building and running guilds and teams with esports goals."
       }
     }
