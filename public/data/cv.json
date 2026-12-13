@@ -26,12 +26,12 @@
     },
     "about": {
       "fr": [
-        "Mon premier programme a été un site de réservation en PHP pour les expositions canines de ma mère. Ont suivi des serveurs de jeu privés en C#, des plugins Minecraft en Java et un premier rack de serveurs personnel : c'est là que j'ai compris qu'un logiciel n'a de valeur qu'une fois en production.",
+        "Mon premier programme a été un site de réservation en PHP pour des expositions canines organisées par ma famille. Ont suivi des serveurs de jeu privés en C#, des plugins Minecraft en Java et un premier rack de serveurs personnel : c'est là que j'ai compris qu'un logiciel n'a de valeur qu'une fois en production.",
         "Après un Bac STI2D, un BTS SIO et un Master à Epitech, tous trois en alternance, j'ai passé huit ans chez Hitech Software à refondre en application web un logiciel Delphi vieux de trente ans. Chez Septeo depuis 2024, j'ai évolué de développeur à porteur de projet, puis à lead développeur d'une refonte mobilisant une cinquantaine de collaborateurs techniques.",
         "Ce qui me motive : une architecture propre et durable, des équipes qui partagent des standards communs, et des outils réellement utilisés."
       ],
       "en": [
-        "My first program was a PHP booking website for my mother's dog shows. It was followed by private game servers in C#, Minecraft plugins in Java and my first home server rack, where I learned that software only delivers value once it runs in production.",
+        "My first program was a PHP booking website for dog shows organised by my family. It was followed by private game servers in C#, Minecraft plugins in Java and my first personal server rack, where I learned that software only delivers value once it runs in production.",
         "After a technical baccalaureate, a two-year software development degree and a Master's at Epitech, all through work-study programmes, I spent eight years at Hitech Software rebuilding a thirty-year-old Delphi product as a web application. At Septeo since 2024, I have progressed from developer to project owner, then to lead developer of a rewrite involving some fifty technical staff.",
         "What motivates me: clean, durable architecture, teams that share common standards, and tools people genuinely use."
       ]
@@ -281,8 +281,8 @@
         "en": "Launch of Kert'App"
       },
       "summary": {
-        "fr": "Application de gestion d'animaux de compagnie créée avec ma mère, toujours maintenue à ce jour.",
-        "en": "Pet management application created with my mother, still maintained today."
+        "fr": "Application de gestion d'animaux de compagnie issue d'un projet familial, toujours maintenue à ce jour.",
+        "en": "Pet management application born from a family project, still maintained today."
       },
       "tech": [
         "ionic",
@@ -320,11 +320,11 @@
       },
       "title": {
         "fr": "Serveurs de jeu et premier rack personnel",
-        "en": "Game servers and a first home server rack"
+        "en": "Game servers and a first personal server rack"
       },
       "summary": {
         "fr": "Serveurs privés Dofus en C#, plugins Minecraft en Java, puis un serveur privé Nostale (émulateur C#) hébergé sur mon premier rack personnel.",
-        "en": "Private Dofus servers in C#, Minecraft plugins in Java, then a private Nostale server (C# emulator) hosted on my first home rack."
+        "en": "Private Dofus servers in C#, Minecraft plugins in Java, then a private Nostale server (C# emulator) hosted on my first personal server rack."
       },
       "tech": [
         "csharp",
@@ -345,8 +345,8 @@
         "en": "First line of code"
       },
       "summary": {
-        "fr": "Un site de réservation en PHP pour les expositions canines de ma mère.",
-        "en": "A PHP booking site for my mother's dog shows."
+        "fr": "Un site de réservation en PHP pour des expositions canines organisées par ma famille.",
+        "en": "A PHP booking site for dog shows organised by my family."
       },
       "tech": [
         "php",
@@ -756,8 +756,8 @@
       "featured": false,
       "year": "2019",
       "tagline": {
-        "fr": "Application de gestion d'animaux de compagnie, créée avec ma mère et commercialisée.",
-        "en": "Pet management application, created with my mother and sold commercially."
+        "fr": "Application de gestion d'animaux de compagnie, issue d'un projet familial et commercialisée.",
+        "en": "Pet management application, born from a family project and sold commercially."
       },
       "description": {
         "fr": "Application mobile et web de suivi des animaux, complétée par un back-office utilisé par des élevages canins pour la facturation et leurs processus internes. Le back-office génère des PDF à partir de modèles .docx paramétrables : factures, récapitulatifs de questionnaires, etc.",
@@ -867,12 +867,12 @@
       "highlights": {
         "fr": [
           "Outil en ligne de commande : babelary push / pull",
-          "Kert'App Front : 15 360 libellés traduits à 100 % dans 12 langues",
+          "Kert'App Front : 15 360 libellés traduits à 100 % dans 12 langues, en plus de l'anglais (langue source)",
           "7 projets suivis, dont Kert'App et GamersCommunity"
         ],
         "en": [
           "Command-line tool: babelary push / pull",
-          "Kert'App Front: 15,360 strings, 100% translated into 12 languages",
+          "Kert'App Front: 15,360 strings, 100% translated into 12 languages on top of English (the source language)",
           "7 projects tracked, including Kert'App and GamersCommunity"
         ]
       },
@@ -946,8 +946,8 @@
         "en": "Decision support for insurance claim experts."
       },
       "description": {
-        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…), puis un formulaire d'expertise calcule les capitaux et les frais selon le contrat et produit des textes prêts à intégrer au dossier. Les contrats des compagnies sont renseignés par ma compagne, experte du domaine.",
-        "en": "A question tree determines the applicable indemnity agreement (IRSI, CIDECOP…), then an assessment form calculates sums insured and costs from the contract and produces ready-to-use text for the claim file. Insurers' contracts are maintained by my partner, a domain expert."
+        "fr": "Un arbre de questions détermine la convention d'indemnisation applicable (IRSI, CIDECOP…), puis un formulaire d'expertise calcule les capitaux et les frais selon le contrat et produit des textes prêts à intégrer au dossier. Les contrats des compagnies sont renseignés par une experte du domaine.",
+        "en": "A question tree determines the applicable indemnity agreement (IRSI, CIDECOP…), then an assessment form calculates sums insured and costs from the contract and produces ready-to-use text for the claim file. Insurers' contracts are maintained by a domain expert."
       },
       "highlights": {
         "fr": [

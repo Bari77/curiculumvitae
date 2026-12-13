@@ -48,8 +48,8 @@
       ],
       "intro": {
         "basic": {
-          "fr": "Kert'App est le carnet de santé de vos animaux, directement sur votre téléphone. Toutes les informations sont réunies au même endroit : vaccins, vermifuges, poids, traitements, coordonnées du vétérinaire. L'application envoie des rappels au moment opportun, pour ne plus rien oublier. Créée avec ma mère, éleveuse, elle compte aujourd'hui plus de 1 000 utilisateurs, et des élevages l'utilisent également pour gérer leurs réservations et leurs factures.",
-          "en": "Kert'App is your pets' health record, right on your phone. Everything is in one place: vaccinations, deworming, weight, treatments, the vet's contact details. The app sends reminders at the right time, so nothing is overlooked. Created with my mother, a dog breeder, it now has more than 1,000 users, and breeders also use it to manage bookings and invoices."
+          "fr": "Kert'App est le carnet de santé de vos animaux, directement sur votre téléphone. Toutes les informations sont réunies au même endroit : vaccins, vermifuges, poids, traitements, coordonnées du vétérinaire. L'application envoie des rappels au moment opportun, pour ne plus rien oublier. Issue d'un projet familial et conçue au contact direct d'un élevage, elle compte aujourd'hui plus de 1 000 utilisateurs, et des élevages l'utilisent également pour gérer leurs réservations et leurs factures.",
+          "en": "Kert'App is your pets' health record, right on your phone. Everything is in one place: vaccinations, deworming, weight, treatments, the vet's contact details. The app sends reminders at the right time, so nothing is overlooked. Born from a family project and shaped alongside a dog breeding business, it now has more than 1,000 users, and breeders also use it to manage bookings and invoices."
         },
         "medium": {
           "fr": "Une application mobile (iOS et Android) et web, avec un modèle freemium : une formule gratuite et trois abonnements de 2,99 € à 8,99 € par mois, payables sur le web, Google Play ou l'App Store. Autour de l'application grand public, un back-office et des formulaires en ligne sont proposés aux élevages professionnels. L'ensemble est hébergé sur mon serveur, disponible en 13 langues, avec plus de 1 600 évolutions livrées depuis 2019.",
@@ -429,11 +429,11 @@
       ],
       "impressive": {
         "fr": [
-          "Outil interne devenu une brique de mes autres produits : 7 projets suivis, dont Kert'App Front à 15 360 libellés traduits en 12 langues",
+          "Outil interne devenu une brique de mes autres produits : 7 projets suivis, dont Kert'App Front : 15 360 libellés traduits dans 12 langues, en plus de l'anglais (langue source)",
           "Intégré aux scripts de build de mes applications"
         ],
         "en": [
-          "An internal tool that became a building block of my other products: 7 projects tracked, including Kert'App Front with 15,360 strings translated into 12 languages",
+          "An internal tool that became a building block of my other products: 7 projects tracked, including Kert'App Front with 15,360 strings translated into 12 languages on top of English (the source language)",
           "Wired into my applications' build scripts"
         ]
       }
@@ -519,8 +519,8 @@
           "en": "An assistant for insurance experts handling water damage or other claims in buildings: it asks the right questions and identifies the applicable rule."
         },
         "medium": {
-          "fr": "Un arbre de questions détermine la convention applicable entre assureurs (IRSI, CIDECOP…), puis l'outil rédige des textes prêts à intégrer au dossier. Les contrats des compagnies sont tenus à jour par ma compagne, experte du domaine.",
-          "en": "A question tree finds the agreement between insurers (IRSI, CIDECOP…), then the tool drafts ready-to-use text for the claim file. Insurers' contracts are kept up to date by my partner, a domain expert."
+          "fr": "Un arbre de questions détermine la convention applicable entre assureurs (IRSI, CIDECOP…), puis l'outil rédige des textes prêts à intégrer au dossier. Les contrats des compagnies sont tenus à jour par une experte du domaine.",
+          "en": "A question tree finds the agreement between insurers (IRSI, CIDECOP…), then the tool drafts ready-to-use text for the claim file. Insurers' contracts are kept up to date by a domain expert."
         },
         "tech": {
           "fr": "Site statique sans dépendance ni étape de build : JavaScript natif, référentiel JSON chargé à la demande par compagnie, état du parcours conservé dans l'URL pour le partage, navigation au clavier, servi par nginx en conteneur.",
